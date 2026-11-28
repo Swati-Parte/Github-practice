@@ -17,7 +17,7 @@ order_id,customer_name,customer_city,restaurant_name,cuisine,restaurant_city,ord
 5016,Kunal Joshi,Indore,Dosa Point,South Indian,Chennai,14/01/2024,40.0,356.54,20,,Wallet,Delivered
 5017,Aisha Gupta,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-26,22.0,337.45,30,2.0,Cash on Delivery,Delivered
 5018,Ishaan Khan,Bhopal,Wrap N Roll,Fast Food,Pune,2024-02-29,,303.48,0,,Cash on Delivery,Cancelled
-5019,Diya Sharma,Bhopal,Burger Barn,Fast Food,Bengaluru,18/01/2024,18.0,1065.33,20,4.0,Credit Card,Delivered
+5019,kunal kumar,Bhopal,Burger Barn,Fast Food,Bengaluru,18/01/2024,18.0,1065.33,20,4.0,Credit Card,Delivered
 5020,Nisha Rao,Delhi,Green Bowl,Healthy,Bengaluru,2024-02-15,,845.6,0,,Cash on Delivery,Cancelled
 5021,Diya Sharma,Hyderabad,Wrap N Roll,Fast Food,Pune,2024-01-01,40.0,307.29,20,,UPI,Delivered
 5022,Neha Malhotra,Mumbai,Spice Route,North Indian,Bhopal,01/02/2024,45.0,194.31,0,1.0,Unknown,Delivered
