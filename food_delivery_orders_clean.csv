@@ -1,0 +1,651 @@
+order_id,customer_name,customer_city,restaurant_name,cuisine,restaurant_city,order_date,delivery_time_minutes,order_amount,delivery_fee,rating,payment_method,order_status
+5001,Saanvi Khan,Chennai,Spice Route,North Indian,Bhopal,10/01/2024,,248.84,0,,UPI,Cancelled
+5002,Zara Gupta,Bengaluru,Burger Barn,Fast Food,Bengaluru,2024-02-24,,743.73,20,,Wallet,Delivered
+5003,Meera Verma,Delhi,Dragon Wok,Chinese,Delhi,2024-01-19,,749.46,49,4.0,UPI,Delivered
+5004,Neha Gupta,Bhopal,Wok This Way,Chinese,Mumbai,28/03/2024,50.0,966.09,40,1.0,Debit Card,Delivered
+5005,Meera Gupta,Pune,Wok This Way,Chinese,Mumbai,2024-02-13,22.0,452.33,0,,Cash on Delivery,Delivered
+5006,Zara Verma,Mumbai,Wrap N Roll,Fast Food,Pune,2024-02-10,50.0,517.69,40,1.0,UPI,Delivered
+5007,Yash Gupta,Bhopal,Sushi Central,Japanese,Delhi,14/03/2024,,1013.02,0,,Cash on Delivery,Cancelled
+5008,Tara Patel,Mumbai,Spice Route,North Indian,Bhopal,2024-01-28,35.0,285.81,20,2.0,Cash on Delivery,Delivered
+5009,Diya Rao,Pune,Dragon Wok,Chinese,Delhi,2024-02-15,25.0,549.46,20,5.0,Credit Card,Delivered
+5010,Rahul Patel,Pune,Spice Route,North Indian,Bhopal,19/01/2024,32.0,537.72,49,4.0,Wallet,Delivered
+5011,Kunal Das,Chennai,Dragon Wok,Chinese,Delhi,2024-01-14,22.0,570.46,20,4.0,Cash on Delivery,Delivered
+5012,Aarav Khan,Mumbai,Wrap N Roll,Fast Food,Pune,2024-01-04,25.0,368.35,40,,Debit Card,Delivered
+5013,Ananya Malhotra,Hyderabad,Wok This Way,Chinese,Mumbai,09/02/2024,30.0,257.3,30,1.0,Credit Card,Delivered
+5014,Tara Khan,Bhopal,Sushi Central,Japanese,Delhi,2024-01-12,25.0,424.17,30,3.0,Credit Card,Delivered
+5015,Meera Reddy,Bengaluru,Cafe Mocha,Cafe,Indore,2024-01-30,18.0,667.42,0,4.0,Cash on Delivery,Delivered
+5016,Kunal Joshi,Indore,Dosa Point,South Indian,Chennai,14/01/2024,40.0,356.54,20,,Wallet,Delivered
+5017,Aisha Gupta,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-26,22.0,337.45,30,2.0,Cash on Delivery,Delivered
+5018,Ishaan Khan,Bhopal,Wrap N Roll,Fast Food,Pune,2024-02-29,,303.48,0,,Cash on Delivery,Cancelled
+5019,Diya Sharma,Bhopal,Burger Barn,Fast Food,Bengaluru,18/01/2024,18.0,1065.33,20,4.0,Credit Card,Delivered
+5020,Nisha Rao,Delhi,Green Bowl,Healthy,Bengaluru,2024-02-15,,845.6,0,,Cash on Delivery,Cancelled
+5021,Diya Sharma,Hyderabad,Wrap N Roll,Fast Food,Pune,2024-01-01,40.0,307.29,20,,UPI,Delivered
+5022,Neha Malhotra,Mumbai,Spice Route,North Indian,Bhopal,01/02/2024,45.0,194.31,0,1.0,Unknown,Delivered
+5023,Saanvi Reddy,Pune,Burger Barn,Fast Food,Bengaluru,2024-03-09,,683.14,0,,Wallet,Cancelled
+5024,Neha Reddy,Hyderabad,Dragon Wok,Chinese,Delhi,2024-01-16,35.0,481.78,20,5.0,Credit Card,Delivered
+5025,Diya Joshi,Delhi,Green Bowl,Healthy,Bengaluru,18/01/2024,,380.57,0,,Cash on Delivery,Cancelled
+5026,Meera Patel,Chennai,Dragon Wok,Chinese,Delhi,2024-02-13,32.0,524.45,0,5.0,Debit Card,Delivered
+5027,Saanvi Mehta,Mumbai,Green Bowl,Healthy,Bengaluru,2024-01-30,,260.02,0,,Debit Card,Cancelled
+5028,Diya Rao,Pune,Curry Leaf,South Indian,Bengaluru,09/03/2024,,749.12,0,,UPI,Cancelled
+5029,Aditya Singh,Bhopal,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-03,30.0,1049.04,0,5.0,Unknown,Delivered
+5030,Nisha Khan,Bhopal,Tandoori Nights,North Indian,Indore,2024-01-21,,340.2,30,4.0,Wallet,Delivered
+5031,Ishaan Singh,Indore,Pizza Corner,Italian,Mumbai,05/01/2024,28.0,919.73,49,,Cash on Delivery,Delivered
+5032,Aisha Rao,Hyderabad,Biryani House,North Indian,Hyderabad,2024-02-20,,473.17,0,,Credit Card,Cancelled
+5033,Aisha Khan,Chennai,Spice Route,North Indian,Bhopal,2024-01-17,35.0,806.72,30,4.0,UPI,Delivered
+5034,Yash Mehta,Bengaluru,Pizza Corner,Italian,Mumbai,06/01/2024,18.0,315.41,40,4.0,Debit Card,Delivered
+5035,Meera Verma,Pune,Bella Pasta,Italian,Pune,2024-01-24,30.0,550.71,40,,Credit Card,Delivered
+5036,Aditya Khan,Chennai,Spice Route,North Indian,Bhopal,2024-02-20,22.0,469.46,20,,Wallet,Delivered
+5037,Simran Das,Indore,Wok This Way,Chinese,Mumbai,20/01/2024,18.0,799.64,20,,Cash on Delivery,Delivered
+5038,Arjun Sharma,Unknown,Spice Route,North Indian,Bhopal,2024-01-06,35.0,528.74,0,1.0,Wallet,Delivered
+5039,Meera Malhotra,Pune,Wok This Way,Chinese,Mumbai,2024-01-09,22.0,678.12,49,,Wallet,Delivered
+5040,Aditya Singh,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,27/01/2024,40.0,832.43,40,2.0,UPI,Delivered
+5041,Simran Reddy,Mumbai,Curry Leaf,South Indian,Bengaluru,2024-02-12,50.0,930.38,30,,Unknown,Delivered
+5042,Yash Iyer,Bengaluru,Wok This Way,Chinese,Mumbai,2024-02-07,40.0,449.82,40,5.0,Wallet,Delivered
+5043,Aarav Mehta,Hyderabad,Biryani House,North Indian,Hyderabad,05/03/2024,,621.92,0,,Cash on Delivery,Cancelled
+5044,Rahul Gupta,Delhi,Burger Barn,Fast Food,Bengaluru,2024-02-03,,289.24,0,,Debit Card,Cancelled
+5045,Priya Das,Bhopal,Spice Route,North Indian,Bhopal,2024-03-03,35.0,575.69,20,3.0,Cash on Delivery,Delivered
+5046,Saanvi Das,Mumbai,Cafe Mocha,Cafe,Indore,02/01/2024,,454.32,0,,UPI,Cancelled
+5047,Tara Rao,Pune,Pizza Corner,Italian,Mumbai,2024-01-14,28.0,845.08,20,4.0,Cash on Delivery,Delivered
+5048,Zara Sharma,Chennai,Burger Barn,Fast Food,Bengaluru,2024-01-27,40.0,201.95,40,,Credit Card,Delivered
+5049,Neha Khan,Delhi,Dragon Wok,Chinese,Delhi,13/02/2024,35.0,418.53,30,,Credit Card,Delivered
+5050,Ishaan Patel,Mumbai,Burger Barn,Fast Food,Bengaluru,2024-03-04,40.0,625.64,30,2.0,Credit Card,Delivered
+5051,Neha Gupta,Indore,Bella Pasta,Italian,Pune,2024-02-03,,362.25,0,,Cash on Delivery,Cancelled
+5052,Nisha Chauhan,Bhopal,Pizza Corner,Italian,Mumbai,14/03/2024,,282.17,0,,Wallet,Cancelled
+5053,Nisha Nair,Chennai,Sushi Central,Japanese,Delhi,2024-02-27,25.0,477.62,0,5.0,Cash on Delivery,Delivered
+5054,Rahul Malhotra,Bhopal,Dragon Wok,Chinese,Delhi,2024-03-08,,1170.85,0,,UPI,Cancelled
+5055,Ananya Kapoor,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,06/01/2024,18.0,281.93,49,,Debit Card,Delivered
+5056,Zara Iyer,Unknown,Pizza Corner,Italian,Mumbai,2024-03-08,,351.29,0,,Credit Card,Cancelled
+5057,Kunal Singh,Indore,Biryani House,North Indian,Hyderabad,2024-02-01,18.0,396.51,20,2.0,Debit Card,Delivered
+5058,Aisha Rao,Mumbai,Dosa Point,South Indian,Chennai,26/03/2024,18.0,538.73,40,3.0,Cash on Delivery,Delivered
+5059,Rohan Gupta,Bengaluru,Dosa Point,South Indian,Chennai,2024-02-09,28.0,353.63,40,4.0,Debit Card,Delivered
+5060,Meera Malhotra,Chennai,Spice Route,North Indian,Bhopal,2024-03-17,18.0,563.13,20,,Credit Card,Delivered
+5061,Kunal Chauhan,Mumbai,Green Bowl,Healthy,Bengaluru,22/01/2024,40.0,344.79,49,5.0,Debit Card,Delivered
+5062,Saanvi Kapoor,Delhi,Spice Route,North Indian,Bhopal,2024-01-11,45.0,519.04,0,4.0,Cash on Delivery,Delivered
+5063,Zara Gupta,Bhopal,Dosa Point,South Indian,Chennai,2024-02-17,32.0,618.66,30,1.0,UPI,Delivered
+5064,Vihaan Verma,Chennai,Wok This Way,Chinese,Mumbai,09/01/2024,,215.1,0,,UPI,Cancelled
+5065,Simran Verma,Pune,Cafe Mocha,Cafe,Indore,2024-03-29,50.0,439.41,0,,Unknown,Delivered
+5066,Kunal Das,Pune,Biryani House,North Indian,Hyderabad,2024-03-04,30.0,671.37,0,4.0,Wallet,Delivered
+5067,Simran Gupta,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,21/01/2024,40.0,217.97,0,,Wallet,Delivered
+5068,Aditya Singh,Mumbai,Tandoori Nights,North Indian,Indore,2024-02-23,25.0,895.26,40,4.0,Credit Card,Delivered
+5069,Devansh Iyer,Pune,Pizza Corner,Italian,Mumbai,2024-03-13,28.0,416.76,30,1.0,Credit Card,Delivered
+5070,Rahul Reddy,Indore,Dragon Wok,Chinese,Delhi,02/02/2024,,682.69,0,,UPI,Cancelled
+5071,Priya Nair,Hyderabad,Spice Route,North Indian,Bhopal,2024-02-07,50.0,202.91,49,4.0,UPI,Delivered
+5072,Nisha Sharma,Unknown,Wrap N Roll,Fast Food,Pune,2024-03-20,25.0,189.33,30,5.0,Credit Card,Delivered
+5073,Kabir Sharma,Indore,Sushi Central,Japanese,Delhi,17/02/2024,18.0,477.81,20,1.0,Wallet,Delivered
+5074,Yash Khan,Mumbai,Curry Leaf,South Indian,Bengaluru,2024-02-20,,580.28,30,4.0,Cash on Delivery,Delivered
+5075,Tara Rao,Chennai,Biryani House,North Indian,Hyderabad,2024-02-16,28.0,560.27,40,5.0,Cash on Delivery,Delivered
+5076,Vihaan Joshi,Hyderabad,Curry Leaf,South Indian,Bengaluru,02/01/2024,22.0,299.62,40,,Wallet,Delivered
+5077,Tara Mehta,Delhi,Curry Leaf,South Indian,Bengaluru,2024-01-09,30.0,665.04,20,4.0,UPI,Delivered
+5078,Aisha Das,Mumbai,Wrap N Roll,Fast Food,Pune,2024-03-29,,318.29,0,,Wallet,Cancelled
+5079,Ishaan Reddy,Bhopal,Burger Barn,Fast Food,Bengaluru,21/01/2024,28.0,279.21,20,5.0,Wallet,Delivered
+5080,Saanvi Iyer,Chennai,Wok This Way,Chinese,Mumbai,2024-03-11,,966.99,0,,Debit Card,Cancelled
+5081,Kunal Kapoor,Delhi,Spice Route,North Indian,Bhopal,2024-03-20,,638.54,0,,Wallet,Cancelled
+5082,Priya Das,Mumbai,Curry Leaf,South Indian,Bengaluru,15/02/2024,45.0,246.3,40,,UPI,Delivered
+5083,Saanvi Gupta,Bhopal,Sushi Central,Japanese,Delhi,2024-01-18,22.0,219.7,49,4.0,Credit Card,Delivered
+5084,Ishaan Nair,Mumbai,Wrap N Roll,Fast Food,Pune,2024-02-02,40.0,1091.36,30,4.0,Debit Card,Delivered
+5085,Nisha Nair,Indore,Spice Route,North Indian,Bhopal,26/01/2024,,319.29,30,3.0,Cash on Delivery,Delivered
+5086,Arjun Verma,Indore,Burger Barn,Fast Food,Bengaluru,2024-03-07,30.0,1076.66,0,,Cash on Delivery,Delivered
+5087,Tara Khan,Indore,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-11,30.0,335.59,0,,Debit Card,Delivered
+5088,Yash Chauhan,Bhopal,Dosa Point,South Indian,Chennai,20/01/2024,45.0,806.9,40,3.0,UPI,Delivered
+5089,Aarav Verma,Bhopal,Pizza Corner,Italian,Mumbai,2024-01-14,50.0,710.82,40,4.0,Wallet,Delivered
+5090,Ishaan Khan,Bhopal,Cafe Mocha,Cafe,Indore,2024-01-20,,216.85,20,4.0,Cash on Delivery,Delivered
+5091,Neha Joshi,Hyderabad,Green Bowl,Healthy,Bengaluru,07/03/2024,18.0,410.92,0,5.0,Unknown,Delivered
+5092,Ananya Sharma,Bengaluru,Dragon Wok,Chinese,Delhi,2024-01-26,50.0,824.83,40,4.0,Wallet,Delivered
+5093,Devansh Malhotra,Bhopal,Biryani House,North Indian,Hyderabad,2024-02-25,25.0,638.53,40,4.0,UPI,Delivered
+5094,Devansh Singh,Bhopal,Sushi Central,Japanese,Delhi,11/03/2024,30.0,870.02,49,4.0,Credit Card,Delivered
+5095,Meera Reddy,Delhi,Green Bowl,Healthy,Bengaluru,2024-02-11,28.0,558.14,49,2.0,Wallet,Delivered
+5096,Aarav Rao,Unknown,Green Bowl,Healthy,Bengaluru,2024-02-09,22.0,561.14,49,,Credit Card,Delivered
+5097,Ishaan Joshi,Delhi,Spice Route,North Indian,Bhopal,04/01/2024,22.0,877.26,0,5.0,UPI,Delivered
+5098,Neha Gupta,Chennai,Dosa Point,South Indian,Chennai,2024-01-27,,185.55,0,,Debit Card,Delivered
+5099,Aisha Reddy,Pune,Bella Pasta,Italian,Pune,2024-02-24,18.0,518.45,30,3.0,Debit Card,Delivered
+5100,Rohan Sharma,Chennai,Dragon Wok,Chinese,Delhi,07/03/2024,45.0,514.12,0,,Credit Card,Delivered
+5101,Rohan Patel,Chennai,Burger Barn,Fast Food,Bengaluru,2024-01-26,18.0,938.04,0,3.0,Cash on Delivery,Delivered
+5102,Priya Joshi,Pune,Curry Leaf,South Indian,Bengaluru,2024-02-06,,1135.2,0,,Cash on Delivery,Cancelled
+5103,Priya Iyer,Unknown,Tandoori Nights,North Indian,Indore,21/02/2024,,1086.43,0,,Cash on Delivery,Cancelled
+5104,Nisha Rao,Delhi,Green Bowl,Healthy,Bengaluru,2024-03-21,50.0,633.95,49,,UPI,Delivered
+5105,Kunal Chauhan,Delhi,Wok This Way,Chinese,Mumbai,2024-03-29,32.0,758.13,20,1.0,Credit Card,Delivered
+5106,Simran Khan,Delhi,Cafe Mocha,Cafe,Indore,11/02/2024,32.0,516.06,20,4.0,Debit Card,Delivered
+5107,Yash Iyer,Bengaluru,Curry Leaf,South Indian,Bengaluru,2024-01-19,30.0,919.96,40,4.0,UPI,Delivered
+5108,Vihaan Kapoor,Bhopal,Dragon Wok,Chinese,Delhi,2024-02-25,40.0,675.51,30,5.0,Credit Card,Delivered
+5109,Meera Rao,Chennai,Sushi Central,Japanese,Delhi,24/03/2024,,962.75,0,,Credit Card,Cancelled
+5110,Saanvi Singh,Mumbai,Dosa Point,South Indian,Chennai,2024-02-21,35.0,811.1,30,1.0,Unknown,Delivered
+5111,Yash Patel,Indore,Dragon Wok,Chinese,Delhi,2024-03-03,,261.7,0,,Wallet,Cancelled
+5112,Kabir Joshi,Mumbai,Wok This Way,Chinese,Mumbai,10/03/2024,,649.52,0,3.0,Wallet,Delivered
+5113,Yash Patel,Unknown,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-16,30.0,794.7,0,4.0,Cash on Delivery,Delivered
+5114,Zara Joshi,Pune,Dosa Point,South Indian,Chennai,2024-02-08,28.0,1136.93,49,2.0,Cash on Delivery,Delivered
+5115,Aisha Reddy,Hyderabad,Burger Barn,Fast Food,Bengaluru,29/01/2024,,303.58,0,,Cash on Delivery,Cancelled
+5116,Priya Joshi,Bengaluru,Cafe Mocha,Cafe,Indore,2024-02-18,40.0,1182.04,20,5.0,Debit Card,Delivered
+5117,Priya Rao,Mumbai,Green Bowl,Healthy,Bengaluru,2024-02-16,18.0,468.33,40,5.0,Wallet,Delivered
+5118,Tara Sharma,Bhopal,Tandoori Nights,North Indian,Indore,24/03/2024,25.0,788.61,49,4.0,Credit Card,Delivered
+5119,Vihaan Patel,Mumbai,Green Bowl,Healthy,Bengaluru,2024-03-11,40.0,1030.74,20,4.0,Wallet,Delivered
+5120,Ananya Iyer,Pune,Dosa Point,South Indian,Chennai,2024-01-18,40.0,735.06,40,4.0,Cash on Delivery,Delivered
+5121,Devansh Sharma,Delhi,Wok This Way,Chinese,Mumbai,30/03/2024,32.0,848.57,40,2.0,Cash on Delivery,Delivered
+5122,Tara Sharma,Bhopal,Sushi Central,Japanese,Delhi,2024-02-12,,248.67,0,,Cash on Delivery,Cancelled
+5123,Zara Khan,Indore,Biryani House,North Indian,Hyderabad,2024-03-25,45.0,648.26,49,4.0,Debit Card,Delivered
+5124,Rohan Mehta,Indore,Dragon Wok,Chinese,Delhi,12/02/2024,32.0,435.28,49,4.0,Cash on Delivery,Delivered
+5125,Rohan Khan,Unknown,Dragon Wok,Chinese,Delhi,2024-03-11,,722.67,0,,Cash on Delivery,Cancelled
+5126,Priya Verma,Chennai,Curry Leaf,South Indian,Bengaluru,2024-03-21,28.0,873.58,0,5.0,Cash on Delivery,Delivered
+5127,Vivaan Rao,Mumbai,Spice Route,North Indian,Bhopal,17/02/2024,,295.63,0,,Wallet,Cancelled
+5128,Vivaan Chauhan,Bhopal,Wrap N Roll,Fast Food,Pune,2024-03-23,50.0,1109.52,40,,UPI,Delivered
+5129,Pooja Das,Hyderabad,Spice Route,North Indian,Bhopal,2024-03-28,40.0,771.57,20,2.0,Wallet,Delivered
+5130,Diya Sharma,Chennai,Spice Route,North Indian,Bhopal,28/03/2024,28.0,1185.98,0,5.0,Credit Card,Delivered
+5131,Kunal Patel,Bhopal,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-29,,916.21,0,,Debit Card,Cancelled
+5132,Nisha Verma,Bhopal,Spice Route,North Indian,Bhopal,2024-01-02,,870.97,0,,UPI,Cancelled
+5133,Priya Verma,Indore,Wrap N Roll,Fast Food,Pune,26/02/2024,32.0,324.79,0,,Credit Card,Delivered
+5134,Kunal Singh,Indore,Pizza Corner,Italian,Mumbai,2024-01-08,32.0,833.49,49,,UPI,Delivered
+5135,Zara Nair,Chennai,Sushi Central,Japanese,Delhi,2024-02-18,30.0,1090.92,40,5.0,Debit Card,Delivered
+5136,Vivaan Mehta,Delhi,Curry Leaf,South Indian,Bengaluru,05/02/2024,,987.12,0,,Cash on Delivery,Cancelled
+5137,Vihaan Reddy,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-01-08,30.0,638.59,20,,UPI,Delivered
+5138,Tara Gupta,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-03-07,,1079.35,0,,Debit Card,Cancelled
+5139,Kabir Gupta,Delhi,Pizza Corner,Italian,Mumbai,16/02/2024,25.0,526.84,49,4.0,UPI,Delivered
+5140,Tara Kapoor,Mumbai,Bella Pasta,Italian,Pune,2024-03-17,18.0,444.58,49,5.0,UPI,Delivered
+5141,Rahul Reddy,Unknown,Dragon Wok,Chinese,Delhi,2024-01-13,,955.61,0,,Credit Card,Cancelled
+5142,Ishaan Das,Mumbai,Spice Route,North Indian,Bhopal,05/01/2024,40.0,1064.2,40,5.0,Wallet,Delivered
+5143,Aditya Singh,Indore,Dosa Point,South Indian,Chennai,2024-03-23,35.0,1116.93,49,4.0,Cash on Delivery,Delivered
+5144,Devansh Nair,Delhi,Pizza Corner,Italian,Mumbai,2024-02-15,18.0,730.48,0,4.0,Wallet,Delivered
+5145,Vivaan Iyer,Delhi,Sweet Tooth Bakery,Bakery,Bhopal,01/01/2024,,860.73,0,,Wallet,Cancelled
+5146,Saanvi Joshi,Pune,Tandoori Nights,North Indian,Indore,2024-02-17,25.0,327.01,20,,UPI,Delivered
+5147,Ishaan Nair,Mumbai,Biryani House,North Indian,Hyderabad,2024-02-17,,296.75,0,,UPI,Cancelled
+5148,Aditya Kapoor,Indore,Biryani House,North Indian,Hyderabad,30/01/2024,32.0,809.59,20,4.0,UPI,Delivered
+5149,Kunal Khan,Pune,Dragon Wok,Chinese,Delhi,2024-02-01,32.0,434.66,30,4.0,Debit Card,Delivered
+5150,Ananya Khan,Bhopal,Burger Barn,Fast Food,Bengaluru,2024-03-02,,275.15,0,,Debit Card,Cancelled
+5151,Meera Iyer,Chennai,Dragon Wok,Chinese,Delhi,21/01/2024,25.0,912.8,30,,UPI,Delivered
+5152,Kunal Sharma,Pune,Bella Pasta,Italian,Pune,2024-02-25,50.0,579.39,30,4.0,Credit Card,Delivered
+5153,Ishaan Reddy,Mumbai,Green Bowl,Healthy,Bengaluru,2024-03-18,28.0,949.34,20,4.0,Wallet,Delivered
+5154,Rohan Reddy,Bhopal,Cafe Mocha,Cafe,Indore,07/03/2024,45.0,907.74,0,3.0,Debit Card,Delivered
+5155,Aditya Sharma,Chennai,Curry Leaf,South Indian,Bengaluru,2024-03-26,18.0,345.35,30,4.0,Debit Card,Delivered
+5156,Kunal Gupta,Mumbai,Cafe Mocha,Cafe,Indore,2024-02-01,,1058.75,0,,Cash on Delivery,Cancelled
+5157,Ananya Malhotra,Hyderabad,Spice Route,North Indian,Bhopal,08/03/2024,,291.09,0,,UPI,Cancelled
+5158,Nisha Sharma,Bhopal,Green Bowl,Healthy,Bengaluru,2024-03-30,,424.49,49,,Cash on Delivery,Delivered
+5159,Ananya Patel,Bhopal,Tandoori Nights,North Indian,Indore,2024-02-29,22.0,675.79,30,5.0,UPI,Delivered
+5160,Meera Khan,Hyderabad,Dragon Wok,Chinese,Delhi,22/01/2024,,169.43,0,,Cash on Delivery,Cancelled
+5161,Vivaan Joshi,Indore,Dosa Point,South Indian,Chennai,2024-02-12,32.0,1035.18,49,2.0,Wallet,Delivered
+5162,Tara Nair,Unknown,Sushi Central,Japanese,Delhi,2024-01-02,32.0,707.34,0,2.0,Credit Card,Delivered
+5163,Vihaan Kapoor,Unknown,Spice Route,North Indian,Bhopal,23/03/2024,30.0,1113.83,49,,Wallet,Delivered
+5164,Ananya Sharma,Chennai,Spice Route,North Indian,Bhopal,2024-02-06,22.0,514.93,20,5.0,Wallet,Delivered
+5165,Aditya Kapoor,Delhi,Tandoori Nights,North Indian,Indore,2024-03-06,50.0,458.28,40,4.0,Debit Card,Delivered
+5166,Kunal Nair,Chennai,Burger Barn,Fast Food,Bengaluru,16/02/2024,40.0,725.43,49,1.0,Debit Card,Delivered
+5167,Neha Das,Chennai,Green Bowl,Healthy,Bengaluru,2024-02-15,45.0,1149.68,30,3.0,Cash on Delivery,Delivered
+5168,Vivaan Sharma,Delhi,Tandoori Nights,North Indian,Indore,2024-03-18,,611.99,0,,Wallet,Cancelled
+5169,Ananya Nair,Delhi,Bella Pasta,Italian,Pune,26/03/2024,50.0,859.11,49,4.0,Wallet,Delivered
+5170,Priya Singh,Delhi,Biryani House,North Indian,Hyderabad,2024-01-14,22.0,953.96,49,1.0,Cash on Delivery,Delivered
+5171,Nisha Iyer,Chennai,Cafe Mocha,Cafe,Indore,2024-02-28,35.0,520.25,30,,Wallet,Delivered
+5172,Devansh Malhotra,Chennai,Pizza Corner,Italian,Mumbai,24/01/2024,50.0,993.1,40,2.0,Wallet,Delivered
+5173,Simran Nair,Indore,Dragon Wok,Chinese,Delhi,2024-01-02,30.0,419.38,40,,Debit Card,Delivered
+5174,Arjun Rao,Chennai,Bella Pasta,Italian,Pune,2024-01-06,,518.66,0,5.0,Wallet,Delivered
+5175,Aisha Khan,Bengaluru,Wok This Way,Chinese,Mumbai,21/02/2024,32.0,805.83,49,,UPI,Delivered
+5176,Rohan Patel,Mumbai,Green Bowl,Healthy,Bengaluru,2024-02-07,35.0,1011.58,49,,Credit Card,Delivered
+5177,Kabir Rao,Delhi,Sushi Central,Japanese,Delhi,2024-03-13,35.0,520.84,0,5.0,UPI,Delivered
+5178,Rohan Das,Mumbai,Spice Route,North Indian,Bhopal,26/03/2024,50.0,333.95,49,4.0,Wallet,Delivered
+5179,Simran Iyer,Delhi,Burger Barn,Fast Food,Bengaluru,2024-03-06,45.0,255.11,20,1.0,Cash on Delivery,Delivered
+5180,Aarav Chauhan,Delhi,Dosa Point,South Indian,Chennai,2024-02-15,50.0,184.53,0,5.0,Debit Card,Delivered
+5181,Meera Das,Bhopal,Spice Route,North Indian,Bhopal,20/03/2024,50.0,384.04,20,4.0,Unknown,Delivered
+5182,Zara Singh,Hyderabad,Dosa Point,South Indian,Chennai,2024-03-27,35.0,904.39,20,4.0,Cash on Delivery,Delivered
+5183,Meera Gupta,Delhi,Bella Pasta,Italian,Pune,2024-02-18,35.0,1170.12,30,,Debit Card,Delivered
+5184,Vihaan Gupta,Mumbai,Biryani House,North Indian,Hyderabad,14/02/2024,30.0,556.73,40,3.0,Credit Card,Delivered
+5185,Diya Nair,Delhi,Dosa Point,South Indian,Chennai,2024-02-04,40.0,976.83,49,1.0,Credit Card,Delivered
+5186,Vihaan Reddy,Pune,Burger Barn,Fast Food,Bengaluru,2024-01-27,30.0,625.33,20,,Cash on Delivery,Delivered
+5187,Simran Reddy,Unknown,Sushi Central,Japanese,Delhi,06/03/2024,18.0,1044.45,40,,Wallet,Delivered
+5188,Pooja Patel,Bengaluru,Dosa Point,South Indian,Chennai,2024-03-25,,221.48,0,,Wallet,Cancelled
+5189,Aditya Nair,Pune,Biryani House,North Indian,Hyderabad,2024-02-21,,573.55,40,,Credit Card,Delivered
+5190,Yash Joshi,Chennai,Sushi Central,Japanese,Delhi,30/03/2024,32.0,1199.94,40,,UPI,Delivered
+5191,Devansh Nair,Bhopal,Spice Route,North Indian,Bhopal,2024-03-18,25.0,357.99,30,2.0,UPI,Delivered
+5192,Rahul Nair,Hyderabad,Burger Barn,Fast Food,Bengaluru,2024-02-02,,853.64,0,,Debit Card,Cancelled
+5193,Aisha Mehta,Bhopal,Dosa Point,South Indian,Chennai,28/03/2024,32.0,981.01,20,5.0,Cash on Delivery,Delivered
+5194,Meera Singh,Mumbai,Dragon Wok,Chinese,Delhi,2024-02-26,,876.2,0,,Wallet,Cancelled
+5195,Arjun Khan,Hyderabad,Spice Route,North Indian,Bhopal,2024-03-30,,737.08,0,,Wallet,Cancelled
+5196,Nisha Nair,Bhopal,Bella Pasta,Italian,Pune,14/02/2024,25.0,361.48,30,4.0,Cash on Delivery,Delivered
+5197,Arjun Kapoor,Delhi,Bella Pasta,Italian,Pune,2024-03-30,50.0,1078.92,20,,Credit Card,Delivered
+5198,Ishaan Khan,Hyderabad,Biryani House,North Indian,Hyderabad,2024-01-27,40.0,453.81,30,4.0,UPI,Delivered
+5199,Pooja Mehta,Hyderabad,Curry Leaf,South Indian,Bengaluru,11/02/2024,25.0,747.64,30,,UPI,Delivered
+5200,Priya Gupta,Indore,Wrap N Roll,Fast Food,Pune,2024-02-03,40.0,663.32,40,4.0,Wallet,Delivered
+5201,Rohan Singh,Bengaluru,Curry Leaf,South Indian,Bengaluru,2024-01-04,30.0,565.04,20,3.0,Credit Card,Delivered
+5202,Yash Patel,Mumbai,Biryani House,North Indian,Hyderabad,09/02/2024,,493.01,20,3.0,Debit Card,Delivered
+5203,Nisha Nair,Bhopal,Tandoori Nights,North Indian,Indore,2024-03-13,,1117.13,0,,UPI,Cancelled
+5204,Ishaan Mehta,Mumbai,Cafe Mocha,Cafe,Indore,2024-01-30,22.0,615.35,40,5.0,Cash on Delivery,Delivered
+5205,Vivaan Rao,Delhi,Tandoori Nights,North Indian,Indore,25/03/2024,22.0,896.32,30,1.0,UPI,Delivered
+5206,Ishaan Das,Pune,Wok This Way,Chinese,Mumbai,2024-03-13,22.0,745.89,40,,Debit Card,Delivered
+5207,Aisha Khan,Chennai,Wrap N Roll,Fast Food,Pune,2024-01-11,,213.01,0,,Wallet,Cancelled
+5208,Tara Malhotra,Delhi,Biryani House,North Indian,Hyderabad,13/02/2024,28.0,815.43,20,,Cash on Delivery,Delivered
+5209,Neha Rao,Indore,Dosa Point,South Indian,Chennai,2024-03-13,25.0,424.14,20,4.0,Wallet,Delivered
+5210,Aisha Iyer,Bengaluru,Sushi Central,Japanese,Delhi,2024-02-02,28.0,388.34,40,,Wallet,Delivered
+5211,Rahul Gupta,Chennai,Tandoori Nights,North Indian,Indore,26/02/2024,22.0,678.29,49,,Wallet,Delivered
+5212,Ishaan Reddy,Hyderabad,Curry Leaf,South Indian,Bengaluru,2024-02-17,18.0,210.43,20,3.0,Unknown,Delivered
+5213,Rohan Iyer,Delhi,Green Bowl,Healthy,Bengaluru,2024-01-12,22.0,1065.73,49,3.0,Credit Card,Delivered
+5214,Devansh Sharma,Pune,Dosa Point,South Indian,Chennai,17/02/2024,40.0,700.94,30,5.0,Wallet,Delivered
+5215,Simran Iyer,Bhopal,Pizza Corner,Italian,Mumbai,2024-02-15,40.0,619.11,49,5.0,UPI,Delivered
+5216,Diya Mehta,Chennai,Wrap N Roll,Fast Food,Pune,2024-02-02,40.0,874.0,30,5.0,UPI,Delivered
+5217,Vivaan Verma,Mumbai,Wrap N Roll,Fast Food,Pune,23/03/2024,25.0,562.19,40,1.0,Cash on Delivery,Delivered
+5218,Tara Chauhan,Bengaluru,Green Bowl,Healthy,Bengaluru,2024-01-17,32.0,195.84,20,1.0,Debit Card,Delivered
+5219,Aarav Chauhan,Hyderabad,Dosa Point,South Indian,Chennai,2024-01-03,18.0,1070.09,49,,Credit Card,Delivered
+5220,Aditya Singh,Indore,Wrap N Roll,Fast Food,Pune,08/03/2024,45.0,296.05,0,5.0,Credit Card,Delivered
+5221,Tara Mehta,Bengaluru,Sushi Central,Japanese,Delhi,2024-01-10,45.0,951.5,30,,Credit Card,Delivered
+5222,Vivaan Chauhan,Unknown,Burger Barn,Fast Food,Bengaluru,2024-02-17,,999.68,0,,Credit Card,Cancelled
+5223,Kunal Das,Hyderabad,Wrap N Roll,Fast Food,Pune,08/02/2024,,766.13,0,,Debit Card,Cancelled
+5224,Yash Chauhan,Mumbai,Wrap N Roll,Fast Food,Pune,2024-01-11,40.0,469.45,30,3.0,Cash on Delivery,Delivered
+5225,Saanvi Patel,Pune,Burger Barn,Fast Food,Bengaluru,2024-01-03,18.0,807.77,20,4.0,UPI,Delivered
+5226,Arjun Iyer,Bengaluru,Cafe Mocha,Cafe,Indore,08/01/2024,,781.07,0,,UPI,Cancelled
+5227,Diya Sharma,Bengaluru,Burger Barn,Fast Food,Bengaluru,2024-03-23,,821.89,0,,Credit Card,Cancelled
+5228,Priya Das,Indore,Spice Route,North Indian,Bhopal,2024-02-23,32.0,241.56,49,1.0,Wallet,Delivered
+5229,Aarav Chauhan,Indore,Dragon Wok,Chinese,Delhi,19/03/2024,22.0,1026.67,20,5.0,Credit Card,Delivered
+5230,Tara Joshi,Chennai,Burger Barn,Fast Food,Bengaluru,2024-03-28,50.0,732.74,49,3.0,Credit Card,Delivered
+5231,Vivaan Mehta,Hyderabad,Pizza Corner,Italian,Mumbai,2024-02-16,30.0,1137.99,20,5.0,Wallet,Delivered
+5232,Tara Khan,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,12/01/2024,,805.86,0,,UPI,Cancelled
+5233,Nisha Joshi,Delhi,Biryani House,North Indian,Hyderabad,2024-01-21,40.0,518.37,20,1.0,Credit Card,Delivered
+5234,Kunal Reddy,Indore,Tandoori Nights,North Indian,Indore,2024-03-25,,218.71,40,3.0,UPI,Delivered
+5235,Vihaan Nair,Bhopal,Spice Route,North Indian,Bhopal,03/02/2024,28.0,403.92,30,3.0,Cash on Delivery,Delivered
+5236,Kabir Patel,Hyderabad,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-18,,446.69,0,,UPI,Cancelled
+5237,Yash Kapoor,Bengaluru,Spice Route,North Indian,Bhopal,2024-01-27,,922.28,0,,Cash on Delivery,Cancelled
+5238,Rohan Sharma,Mumbai,Green Bowl,Healthy,Bengaluru,02/01/2024,32.0,467.84,49,5.0,Credit Card,Delivered
+5239,Aisha Das,Indore,Wrap N Roll,Fast Food,Pune,2024-01-31,18.0,808.71,0,4.0,Wallet,Delivered
+5240,Devansh Sharma,Bhopal,Tandoori Nights,North Indian,Indore,2024-01-15,45.0,661.72,20,2.0,UPI,Delivered
+5241,Devansh Iyer,Indore,Green Bowl,Healthy,Bengaluru,10/01/2024,22.0,375.89,20,4.0,Unknown,Delivered
+5242,Kabir Verma,Chennai,Bella Pasta,Italian,Pune,2024-02-04,45.0,872.55,40,4.0,Wallet,Delivered
+5243,Devansh Singh,Chennai,Bella Pasta,Italian,Pune,2024-03-10,35.0,1171.58,40,2.0,Credit Card,Delivered
+5244,Arjun Singh,Chennai,Biryani House,North Indian,Hyderabad,26/01/2024,18.0,241.15,49,5.0,Cash on Delivery,Delivered
+5245,Neha Chauhan,Hyderabad,Spice Route,North Indian,Bhopal,2024-03-01,32.0,1046.15,49,,Wallet,Delivered
+5246,Devansh Das,Indore,Tandoori Nights,North Indian,Indore,2024-02-20,,429.73,0,,UPI,Cancelled
+5247,Simran Singh,Pune,Biryani House,North Indian,Hyderabad,14/02/2024,25.0,650.45,20,5.0,Wallet,Delivered
+5248,Tara Nair,Delhi,Biryani House,North Indian,Hyderabad,2024-03-25,32.0,822.55,0,2.0,Debit Card,Delivered
+5249,Diya Singh,Chennai,Bella Pasta,Italian,Pune,2024-02-15,40.0,698.72,30,,UPI,Delivered
+5250,Ananya Kapoor,Hyderabad,Sweet Tooth Bakery,Bakery,Bhopal,23/01/2024,32.0,307.37,20,1.0,Wallet,Delivered
+5251,Vihaan Singh,Bhopal,Spice Route,North Indian,Bhopal,2024-03-14,45.0,770.12,30,4.0,Debit Card,Delivered
+5252,Arjun Malhotra,Mumbai,Curry Leaf,South Indian,Bengaluru,2024-02-24,,454.98,0,,UPI,Cancelled
+5253,Rohan Rao,Chennai,Wrap N Roll,Fast Food,Pune,02/02/2024,25.0,554.63,49,,Credit Card,Delivered
+5254,Aditya Reddy,Indore,Tandoori Nights,North Indian,Indore,2024-02-27,,702.11,40,5.0,UPI,Delivered
+5255,Zara Rao,Hyderabad,Green Bowl,Healthy,Bengaluru,2024-01-09,18.0,665.83,49,,Credit Card,Delivered
+5256,Yash Mehta,Indore,Sweet Tooth Bakery,Bakery,Bhopal,28/02/2024,50.0,381.74,0,5.0,UPI,Delivered
+5257,Kunal Verma,Bengaluru,Bella Pasta,Italian,Pune,2024-03-02,,727.9,0,,Wallet,Cancelled
+5258,Aisha Khan,Indore,Dosa Point,South Indian,Chennai,2024-03-07,,345.45,0,,Debit Card,Cancelled
+5259,Yash Mehta,Chennai,Green Bowl,Healthy,Bengaluru,23/02/2024,35.0,472.19,20,2.0,Wallet,Delivered
+5260,Neha Joshi,Hyderabad,Wok This Way,Chinese,Mumbai,2024-03-15,28.0,1126.98,30,1.0,Wallet,Delivered
+5261,Aditya Rao,Indore,Pizza Corner,Italian,Mumbai,2024-01-29,50.0,456.11,20,,Cash on Delivery,Delivered
+5262,Kabir Verma,Delhi,Biryani House,North Indian,Hyderabad,22/03/2024,50.0,293.85,0,1.0,Unknown,Delivered
+5263,Ishaan Malhotra,Bengaluru,Cafe Mocha,Cafe,Indore,2024-03-27,25.0,992.03,49,4.0,Credit Card,Delivered
+5264,Aditya Verma,Chennai,Sushi Central,Japanese,Delhi,2024-02-02,25.0,614.53,40,5.0,Credit Card,Delivered
+5265,Meera Chauhan,Delhi,Green Bowl,Healthy,Bengaluru,03/02/2024,,1033.37,20,4.0,Cash on Delivery,Delivered
+5266,Rohan Nair,Mumbai,Wok This Way,Chinese,Mumbai,2024-01-20,22.0,601.35,40,5.0,Debit Card,Delivered
+5267,Arjun Gupta,Pune,Bella Pasta,Italian,Pune,2024-01-03,28.0,671.38,0,1.0,Debit Card,Delivered
+5268,Aditya Reddy,Delhi,Pizza Corner,Italian,Mumbai,30/01/2024,50.0,464.86,49,5.0,UPI,Delivered
+5269,Vivaan Patel,Indore,Wok This Way,Chinese,Mumbai,2024-03-02,22.0,929.47,20,4.0,UPI,Delivered
+5270,Ananya Patel,Chennai,Spice Route,North Indian,Bhopal,2024-01-05,,758.2,40,4.0,Cash on Delivery,Delivered
+5271,Yash Patel,Indore,Sushi Central,Japanese,Delhi,12/01/2024,30.0,1034.41,40,4.0,Debit Card,Delivered
+5272,Priya Singh,Mumbai,Wok This Way,Chinese,Mumbai,2024-02-01,30.0,712.24,49,3.0,Credit Card,Delivered
+5273,Meera Nair,Mumbai,Tandoori Nights,North Indian,Indore,2024-01-07,28.0,980.6,49,4.0,UPI,Delivered
+5274,Aarav Rao,Chennai,Burger Barn,Fast Food,Bengaluru,15/01/2024,,1085.03,0,,Credit Card,Delivered
+5275,Pooja Verma,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-02-13,,193.28,0,,Credit Card,Cancelled
+5276,Kunal Patel,Bhopal,Green Bowl,Healthy,Bengaluru,2024-02-22,25.0,183.85,20,,Credit Card,Delivered
+5277,Kabir Nair,Indore,Tandoori Nights,North Indian,Indore,01/01/2024,45.0,653.71,40,3.0,UPI,Delivered
+5278,Aisha Verma,Indore,Tandoori Nights,North Indian,Indore,2024-03-24,40.0,516.66,20,,Cash on Delivery,Delivered
+5279,Vivaan Kapoor,Delhi,Dragon Wok,Chinese,Delhi,2024-03-22,50.0,1064.37,30,,UPI,Delivered
+5280,Meera Nair,Bengaluru,Wok This Way,Chinese,Mumbai,12/03/2024,35.0,667.25,0,,Cash on Delivery,Delivered
+5281,Vihaan Das,Unknown,Sushi Central,Japanese,Delhi,2024-03-27,,506.57,0,,Cash on Delivery,Cancelled
+5282,Aarav Iyer,Hyderabad,Dragon Wok,Chinese,Delhi,2024-03-18,28.0,303.12,49,5.0,Debit Card,Delivered
+5283,Saanvi Gupta,Pune,Cafe Mocha,Cafe,Indore,26/02/2024,22.0,715.09,20,4.0,UPI,Delivered
+5284,Saanvi Khan,Indore,Dosa Point,South Indian,Chennai,2024-02-14,,790.75,0,,Debit Card,Cancelled
+5285,Simran Reddy,Delhi,Burger Barn,Fast Food,Bengaluru,2024-01-02,40.0,334.11,20,,Debit Card,Delivered
+5286,Devansh Das,Delhi,Sushi Central,Japanese,Delhi,23/02/2024,30.0,805.22,40,4.0,Debit Card,Delivered
+5287,Arjun Verma,Hyderabad,Bella Pasta,Italian,Pune,2024-03-29,,209.83,0,,Wallet,Cancelled
+5288,Diya Kapoor,Bhopal,Wok This Way,Chinese,Mumbai,2024-01-18,25.0,1133.39,30,4.0,Wallet,Delivered
+5289,Ishaan Singh,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,10/03/2024,,725.62,40,5.0,Cash on Delivery,Delivered
+5290,Nisha Chauhan,Delhi,Wok This Way,Chinese,Mumbai,2024-01-07,28.0,514.61,20,,UPI,Delivered
+5291,Rohan Verma,Pune,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-16,,346.5,0,,Cash on Delivery,Cancelled
+5292,Ananya Singh,Indore,Bella Pasta,Italian,Pune,19/02/2024,28.0,646.18,0,,Cash on Delivery,Delivered
+5293,Saanvi Verma,Delhi,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-09,22.0,736.68,40,4.0,Cash on Delivery,Delivered
+5294,Rohan Iyer,Pune,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-02,30.0,1017.98,49,3.0,Wallet,Delivered
+5295,Aditya Iyer,Chennai,Tandoori Nights,North Indian,Indore,09/02/2024,35.0,335.24,0,2.0,Debit Card,Delivered
+5296,Ishaan Khan,Chennai,Green Bowl,Healthy,Bengaluru,2024-02-06,35.0,505.67,0,5.0,Unknown,Delivered
+5297,Zara Das,Bengaluru,Cafe Mocha,Cafe,Indore,2024-02-05,25.0,863.52,20,4.0,Credit Card,Delivered
+5298,Devansh Das,Pune,Sushi Central,Japanese,Delhi,19/02/2024,50.0,438.83,0,,Wallet,Delivered
+5299,Ananya Joshi,Mumbai,Spice Route,North Indian,Bhopal,2024-03-30,28.0,277.93,30,5.0,Cash on Delivery,Delivered
+5300,Vivaan Kapoor,Bhopal,Burger Barn,Fast Food,Bengaluru,2024-02-29,32.0,385.69,30,,Wallet,Delivered
+5301,Rohan Sharma,Bengaluru,Spice Route,North Indian,Bhopal,05/03/2024,22.0,543.13,30,,UPI,Delivered
+5302,Meera Verma,Indore,Bella Pasta,Italian,Pune,2024-03-25,,224.95,0,,Wallet,Cancelled
+5303,Pooja Kapoor,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-01-25,22.0,323.85,20,,UPI,Delivered
+5304,Kabir Singh,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,30/03/2024,,461.04,0,,Wallet,Cancelled
+5305,Aarav Singh,Indore,Curry Leaf,South Indian,Bengaluru,2024-03-13,22.0,1191.04,30,5.0,Credit Card,Delivered
+5306,Pooja Kapoor,Mumbai,Tandoori Nights,North Indian,Indore,2024-01-20,22.0,1078.48,40,3.0,Debit Card,Delivered
+5307,Ananya Singh,Chennai,Bella Pasta,Italian,Pune,02/02/2024,30.0,1134.39,20,,Cash on Delivery,Delivered
+5308,Zara Khan,Delhi,Tandoori Nights,North Indian,Indore,2024-01-28,18.0,707.83,0,5.0,Cash on Delivery,Delivered
+5309,Aditya Chauhan,Indore,Burger Barn,Fast Food,Bengaluru,2024-02-29,18.0,821.44,20,4.0,Credit Card,Delivered
+5310,Rahul Khan,Bengaluru,Wok This Way,Chinese,Mumbai,14/03/2024,22.0,818.2,40,,UPI,Delivered
+5311,Pooja Nair,Hyderabad,Green Bowl,Healthy,Bengaluru,2024-03-01,50.0,274.31,40,2.0,UPI,Delivered
+5312,Aarav Das,Bengaluru,Cafe Mocha,Cafe,Indore,2024-03-23,18.0,248.49,20,5.0,Cash on Delivery,Delivered
+5313,Meera Verma,Chennai,Spice Route,North Indian,Bhopal,20/01/2024,22.0,652.79,0,4.0,Credit Card,Delivered
+5314,Ananya Das,Bhopal,Biryani House,North Indian,Hyderabad,2024-01-04,45.0,1012.42,49,,Wallet,Delivered
+5315,Vivaan Mehta,Hyderabad,Sushi Central,Japanese,Delhi,2024-01-01,45.0,368.96,20,1.0,Credit Card,Delivered
+5316,Zara Iyer,Mumbai,Burger Barn,Fast Food,Bengaluru,15/02/2024,22.0,242.23,20,5.0,Debit Card,Delivered
+5317,Priya Chauhan,Bengaluru,Tandoori Nights,North Indian,Indore,2024-01-10,28.0,867.02,49,,Cash on Delivery,Delivered
+5318,Aisha Reddy,Mumbai,Biryani House,North Indian,Hyderabad,2024-01-08,35.0,182.15,20,5.0,Credit Card,Delivered
+5319,Diya Singh,Pune,Spice Route,North Indian,Bhopal,11/02/2024,,320.24,20,,Cash on Delivery,Delivered
+5320,Saanvi Singh,Bengaluru,Dragon Wok,Chinese,Delhi,2024-03-09,32.0,392.32,30,5.0,Credit Card,Delivered
+5321,Ananya Verma,Indore,Sushi Central,Japanese,Delhi,2024-02-13,25.0,714.14,40,4.0,Wallet,Delivered
+5322,Zara Gupta,Bengaluru,Pizza Corner,Italian,Mumbai,02/01/2024,25.0,602.96,0,,Cash on Delivery,Delivered
+5323,Rohan Das,Bengaluru,Pizza Corner,Italian,Mumbai,2024-01-04,50.0,1059.55,30,,Wallet,Delivered
+5324,Vihaan Mehta,Mumbai,Cafe Mocha,Cafe,Indore,2024-01-09,25.0,227.12,0,,UPI,Delivered
+5325,Nisha Kapoor,Delhi,Pizza Corner,Italian,Mumbai,08/02/2024,40.0,881.61,20,5.0,Cash on Delivery,Delivered
+5326,Meera Iyer,Bengaluru,Sushi Central,Japanese,Delhi,2024-02-12,22.0,160.3,20,5.0,Credit Card,Delivered
+5327,Nisha Patel,Bhopal,Wok This Way,Chinese,Mumbai,2024-01-13,,210.1,0,,UPI,Cancelled
+5328,Aarav Singh,Delhi,Bella Pasta,Italian,Pune,10/03/2024,32.0,295.28,30,3.0,Credit Card,Delivered
+5329,Ishaan Mehta,Unknown,Dosa Point,South Indian,Chennai,2024-03-24,32.0,379.97,40,4.0,Cash on Delivery,Delivered
+5330,Vihaan Joshi,Bengaluru,Spice Route,North Indian,Bhopal,2024-03-01,45.0,271.64,40,1.0,UPI,Delivered
+5331,Meera Rao,Hyderabad,Tandoori Nights,North Indian,Indore,25/01/2024,28.0,529.2,40,3.0,Wallet,Delivered
+5332,Kabir Das,Mumbai,Dragon Wok,Chinese,Delhi,2024-03-08,32.0,697.62,49,4.0,UPI,Delivered
+5333,Kunal Khan,Mumbai,Sushi Central,Japanese,Delhi,2024-02-10,22.0,444.66,30,5.0,Cash on Delivery,Delivered
+5334,Aisha Sharma,Hyderabad,Cafe Mocha,Cafe,Indore,05/01/2024,,395.79,40,,Credit Card,Delivered
+5335,Saanvi Verma,Unknown,Green Bowl,Healthy,Bengaluru,2024-03-24,40.0,388.23,49,5.0,Cash on Delivery,Delivered
+5336,Diya Reddy,Pune,Bella Pasta,Italian,Pune,2024-03-15,,219.54,0,4.0,UPI,Delivered
+5337,Tara Malhotra,Bengaluru,Green Bowl,Healthy,Bengaluru,28/01/2024,40.0,643.96,30,4.0,Credit Card,Delivered
+5338,Ishaan Chauhan,Chennai,Cafe Mocha,Cafe,Indore,2024-01-03,18.0,958.53,20,4.0,Wallet,Delivered
+5339,Neha Das,Delhi,Dosa Point,South Indian,Chennai,2024-03-12,25.0,1158.26,20,,Credit Card,Delivered
+5340,Meera Rao,Delhi,Wrap N Roll,Fast Food,Pune,27/02/2024,,415.84,49,4.0,Credit Card,Delivered
+5341,Zara Iyer,Bhopal,Green Bowl,Healthy,Bengaluru,2024-01-14,,1099.16,0,,Debit Card,Cancelled
+5342,Aditya Das,Pune,Sushi Central,Japanese,Delhi,2024-03-06,,618.59,40,,Wallet,Delivered
+5343,Neha Reddy,Chennai,Wrap N Roll,Fast Food,Pune,02/02/2024,,340.6,30,4.0,Cash on Delivery,Delivered
+5344,Aditya Verma,Hyderabad,Sushi Central,Japanese,Delhi,2024-02-11,32.0,160.09,40,,Credit Card,Delivered
+5345,Zara Gupta,Bengaluru,Dragon Wok,Chinese,Delhi,2024-02-21,,1095.1,0,,Debit Card,Cancelled
+5346,Tara Khan,Bengaluru,Dosa Point,South Indian,Chennai,04/02/2024,50.0,685.38,40,2.0,UPI,Delivered
+5347,Neha Joshi,Indore,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-25,,1001.94,0,,Credit Card,Delivered
+5348,Rohan Reddy,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-01-26,25.0,1042.8,30,5.0,Wallet,Delivered
+5349,Vivaan Reddy,Bhopal,Cafe Mocha,Cafe,Indore,12/03/2024,25.0,223.55,0,5.0,Unknown,Delivered
+5350,Pooja Nair,Bhopal,Tandoori Nights,North Indian,Indore,2024-01-11,,1168.46,0,,Cash on Delivery,Cancelled
+5351,Zara Malhotra,Pune,Spice Route,North Indian,Bhopal,2024-01-11,50.0,428.84,0,5.0,Debit Card,Delivered
+5352,Arjun Malhotra,Unknown,Wrap N Roll,Fast Food,Pune,12/03/2024,,938.84,0,,Cash on Delivery,Cancelled
+5353,Aditya Malhotra,Mumbai,Wrap N Roll,Fast Food,Pune,2024-01-20,28.0,893.15,40,,UPI,Delivered
+5354,Aarav Reddy,Bengaluru,Biryani House,North Indian,Hyderabad,2024-03-22,35.0,938.38,49,,Wallet,Delivered
+5355,Aarav Nair,Pune,Sushi Central,Japanese,Delhi,29/03/2024,28.0,351.95,20,4.0,Debit Card,Delivered
+5356,Saanvi Mehta,Chennai,Burger Barn,Fast Food,Bengaluru,2024-02-09,30.0,789.67,0,5.0,Debit Card,Delivered
+5357,Meera Kapoor,Bhopal,Bella Pasta,Italian,Pune,2024-01-16,,904.28,30,1.0,Wallet,Delivered
+5358,Simran Das,Chennai,Tandoori Nights,North Indian,Indore,02/02/2024,,689.23,0,,Debit Card,Cancelled
+5359,Pooja Joshi,Hyderabad,Green Bowl,Healthy,Bengaluru,2024-02-10,22.0,260.2,40,,Debit Card,Delivered
+5360,Neha Khan,Mumbai,Sushi Central,Japanese,Delhi,2024-03-20,35.0,840.51,30,,UPI,Delivered
+5361,Devansh Verma,Bhopal,Green Bowl,Healthy,Bengaluru,26/03/2024,32.0,261.88,0,4.0,Wallet,Delivered
+5362,Vihaan Rao,Indore,Tandoori Nights,North Indian,Indore,2024-02-01,30.0,729.53,0,2.0,Cash on Delivery,Delivered
+5363,Kunal Das,Unknown,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-17,22.0,1111.29,40,,Debit Card,Delivered
+5364,Pooja Khan,Indore,Curry Leaf,South Indian,Bengaluru,13/02/2024,18.0,842.63,0,4.0,Wallet,Delivered
+5365,Vivaan Verma,Indore,Biryani House,North Indian,Hyderabad,2024-02-10,,429.28,0,,Debit Card,Cancelled
+5366,Ananya Nair,Bhopal,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-22,,745.32,20,5.0,Credit Card,Delivered
+5367,Aisha Chauhan,Chennai,Biryani House,North Indian,Hyderabad,09/02/2024,,716.08,30,5.0,Debit Card,Delivered
+5368,Diya Verma,Hyderabad,Wok This Way,Chinese,Mumbai,2024-02-29,32.0,1063.34,20,3.0,Credit Card,Delivered
+5369,Aarav Nair,Indore,Wrap N Roll,Fast Food,Pune,2024-01-09,,205.17,40,2.0,Debit Card,Delivered
+5370,Aisha Malhotra,Indore,Cafe Mocha,Cafe,Indore,09/02/2024,50.0,519.89,0,,Wallet,Delivered
+5371,Yash Nair,Bengaluru,Bella Pasta,Italian,Pune,2024-03-10,,1156.6,0,,UPI,Delivered
+5372,Diya Rao,Mumbai,Burger Barn,Fast Food,Bengaluru,2024-02-07,,978.31,0,,UPI,Cancelled
+5373,Meera Joshi,Chennai,Dragon Wok,Chinese,Delhi,22/03/2024,32.0,1126.26,20,4.0,Debit Card,Delivered
+5374,Arjun Sharma,Delhi,Dragon Wok,Chinese,Delhi,2024-03-12,,322.27,0,,Wallet,Cancelled
+5375,Vivaan Verma,Bengaluru,Spice Route,North Indian,Bhopal,2024-03-05,,900.08,0,,Wallet,Cancelled
+5376,Diya Kapoor,Bhopal,Curry Leaf,South Indian,Bengaluru,18/03/2024,35.0,784.36,20,4.0,Wallet,Delivered
+5377,Saanvi Patel,Bengaluru,Pizza Corner,Italian,Mumbai,2024-01-30,25.0,334.23,49,4.0,Wallet,Delivered
+5378,Simran Reddy,Pune,Green Bowl,Healthy,Bengaluru,2024-03-06,22.0,1141.33,40,5.0,Wallet,Delivered
+5379,Aisha Reddy,Indore,Sweet Tooth Bakery,Bakery,Bhopal,01/02/2024,,389.06,0,,Debit Card,Cancelled
+5380,Kabir Kapoor,Mumbai,Dosa Point,South Indian,Chennai,2024-03-16,35.0,679.79,20,1.0,Cash on Delivery,Delivered
+5381,Nisha Malhotra,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-03-06,32.0,327.65,0,2.0,UPI,Delivered
+5382,Tara Das,Delhi,Biryani House,North Indian,Hyderabad,14/03/2024,32.0,193.72,40,,Cash on Delivery,Delivered
+5383,Aisha Sharma,Delhi,Bella Pasta,Italian,Pune,2024-03-27,,980.57,0,,Wallet,Cancelled
+5384,Neha Das,Delhi,Tandoori Nights,North Indian,Indore,2024-01-18,,990.52,0,,Wallet,Cancelled
+5385,Tara Sharma,Indore,Burger Barn,Fast Food,Bengaluru,11/02/2024,30.0,650.76,30,2.0,Wallet,Delivered
+5386,Tara Das,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-21,30.0,439.61,30,1.0,Credit Card,Delivered
+5387,Kabir Verma,Delhi,Pizza Corner,Italian,Mumbai,2024-01-30,22.0,608.46,0,4.0,Wallet,Delivered
+5388,Diya Rao,Bengaluru,Cafe Mocha,Cafe,Indore,04/03/2024,,555.05,0,,Credit Card,Cancelled
+5389,Vivaan Patel,Mumbai,Spice Route,North Indian,Bhopal,2024-02-11,40.0,811.61,0,4.0,UPI,Delivered
+5390,Kabir Joshi,Mumbai,Bella Pasta,Italian,Pune,2024-02-20,18.0,618.46,40,,Credit Card,Delivered
+5391,Aisha Verma,Hyderabad,Wrap N Roll,Fast Food,Pune,28/03/2024,,972.35,0,,Unknown,Cancelled
+5392,Aisha Chauhan,Chennai,Curry Leaf,South Indian,Bengaluru,2024-01-07,,738.86,0,,Cash on Delivery,Cancelled
+5393,Aarav Sharma,Indore,Cafe Mocha,Cafe,Indore,2024-03-26,32.0,549.55,40,1.0,Wallet,Delivered
+5394,Vihaan Reddy,Pune,Sweet Tooth Bakery,Bakery,Bhopal,26/03/2024,32.0,1012.3,49,3.0,Wallet,Delivered
+5395,Neha Malhotra,Pune,Wok This Way,Chinese,Mumbai,2024-01-06,35.0,949.1,49,4.0,Wallet,Delivered
+5396,Rahul Khan,Mumbai,Pizza Corner,Italian,Mumbai,2024-01-15,22.0,607.14,30,1.0,Debit Card,Delivered
+5397,Kabir Gupta,Pune,Sweet Tooth Bakery,Bakery,Bhopal,17/02/2024,45.0,683.31,49,2.0,Wallet,Delivered
+5398,Aisha Chauhan,Chennai,Cafe Mocha,Cafe,Indore,2024-03-01,,198.65,0,,Debit Card,Cancelled
+5399,Devansh Khan,Unknown,Biryani House,North Indian,Hyderabad,2024-02-18,,422.7,0,,UPI,Cancelled
+5400,Vivaan Reddy,Hyderabad,Wok This Way,Chinese,Mumbai,11/01/2024,25.0,510.39,49,4.0,UPI,Delivered
+5401,Ishaan Patel,Bengaluru,Biryani House,North Indian,Hyderabad,2024-01-29,25.0,1108.24,20,,Debit Card,Delivered
+5402,Neha Kapoor,Bengaluru,Dragon Wok,Chinese,Delhi,2024-03-01,,866.1,0,,Credit Card,Cancelled
+5403,Kabir Singh,Delhi,Sushi Central,Japanese,Delhi,16/01/2024,25.0,575.4,20,1.0,Cash on Delivery,Delivered
+5404,Neha Malhotra,Indore,Bella Pasta,Italian,Pune,2024-01-13,40.0,1157.77,20,,Debit Card,Delivered
+5405,Saanvi Sharma,Indore,Wok This Way,Chinese,Mumbai,2024-01-16,,628.01,0,,Wallet,Cancelled
+5406,Priya Reddy,Delhi,Dosa Point,South Indian,Chennai,18/03/2024,50.0,457.73,20,5.0,Unknown,Delivered
+5407,Arjun Iyer,Bengaluru,Tandoori Nights,North Indian,Indore,2024-03-28,,255.74,20,,UPI,Delivered
+5408,Nisha Chauhan,Bhopal,Bella Pasta,Italian,Pune,2024-03-16,28.0,339.77,49,4.0,Credit Card,Delivered
+5409,Devansh Chauhan,Chennai,Cafe Mocha,Cafe,Indore,04/01/2024,22.0,1021.93,40,4.0,Wallet,Delivered
+5410,Aarav Verma,Chennai,Burger Barn,Fast Food,Bengaluru,2024-03-24,45.0,540.39,30,4.0,Debit Card,Delivered
+5411,Ishaan Patel,Delhi,Tandoori Nights,North Indian,Indore,2024-03-16,45.0,281.03,30,,Wallet,Delivered
+5412,Aarav Verma,Bengaluru,Curry Leaf,South Indian,Bengaluru,31/01/2024,,156.03,0,,Credit Card,Cancelled
+5413,Zara Chauhan,Hyderabad,Dosa Point,South Indian,Chennai,2024-03-26,,201.4,0,,Credit Card,Cancelled
+5414,Aditya Singh,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-12,22.0,232.78,30,,Cash on Delivery,Delivered
+5415,Saanvi Iyer,Chennai,Wrap N Roll,Fast Food,Pune,06/01/2024,,1189.33,20,5.0,Debit Card,Delivered
+5416,Devansh Reddy,Chennai,Dosa Point,South Indian,Chennai,2024-03-26,22.0,421.91,40,4.0,Unknown,Delivered
+5417,Kabir Rao,Mumbai,Sushi Central,Japanese,Delhi,2024-02-06,,501.72,0,,Debit Card,Cancelled
+5418,Zara Gupta,Delhi,Tandoori Nights,North Indian,Indore,08/01/2024,35.0,1190.14,0,,Cash on Delivery,Delivered
+5419,Rahul Kapoor,Pune,Green Bowl,Healthy,Bengaluru,2024-03-16,,647.19,0,,UPI,Cancelled
+5420,Pooja Patel,Bhopal,Tandoori Nights,North Indian,Indore,2024-02-11,32.0,382.05,30,4.0,Debit Card,Delivered
+5421,Kunal Kapoor,Delhi,Curry Leaf,South Indian,Bengaluru,12/01/2024,,602.2,20,4.0,Debit Card,Delivered
+5422,Yash Nair,Bhopal,Spice Route,North Indian,Bhopal,2024-02-15,32.0,471.34,49,,Wallet,Delivered
+5423,Rahul Reddy,Pune,Dosa Point,South Indian,Chennai,2024-03-02,45.0,282.69,30,,Wallet,Delivered
+5424,Diya Sharma,Chennai,Sushi Central,Japanese,Delhi,17/03/2024,22.0,708.42,30,,Cash on Delivery,Delivered
+5425,Arjun Das,Pune,Dragon Wok,Chinese,Delhi,2024-01-05,,656.7,0,,Cash on Delivery,Cancelled
+5426,Aditya Joshi,Bengaluru,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-25,18.0,859.98,30,4.0,Wallet,Delivered
+5427,Simran Mehta,Bengaluru,Bella Pasta,Italian,Pune,01/03/2024,40.0,985.44,20,5.0,Debit Card,Delivered
+5428,Diya Chauhan,Chennai,Pizza Corner,Italian,Mumbai,2024-02-23,25.0,311.61,20,3.0,Debit Card,Delivered
+5429,Vivaan Patel,Bhopal,Dragon Wok,Chinese,Delhi,2024-01-25,22.0,973.41,49,5.0,Debit Card,Delivered
+5430,Nisha Sharma,Chennai,Curry Leaf,South Indian,Bengaluru,18/02/2024,32.0,922.54,0,3.0,Credit Card,Delivered
+5431,Aarav Nair,Pune,Dosa Point,South Indian,Chennai,2024-01-31,32.0,765.29,49,5.0,UPI,Delivered
+5432,Aditya Kapoor,Mumbai,Dosa Point,South Indian,Chennai,2024-02-26,18.0,587.27,30,4.0,UPI,Delivered
+5433,Zara Nair,Indore,Dosa Point,South Indian,Chennai,18/02/2024,30.0,695.67,49,4.0,Cash on Delivery,Delivered
+5434,Vivaan Das,Hyderabad,Wrap N Roll,Fast Food,Pune,2024-03-20,45.0,779.15,40,2.0,Credit Card,Delivered
+5435,Devansh Kapoor,Mumbai,Wok This Way,Chinese,Mumbai,2024-01-28,25.0,220.85,0,3.0,UPI,Delivered
+5436,Pooja Joshi,Indore,Curry Leaf,South Indian,Bengaluru,13/01/2024,30.0,668.4,30,,Credit Card,Delivered
+5437,Simran Singh,Pune,Wrap N Roll,Fast Food,Pune,2024-02-17,,534.34,0,,Debit Card,Cancelled
+5438,Ishaan Rao,Bhopal,Dosa Point,South Indian,Chennai,2024-02-21,,1198.38,20,,Cash on Delivery,Delivered
+5439,Pooja Kapoor,Delhi,Biryani House,North Indian,Hyderabad,08/01/2024,,380.7,30,2.0,UPI,Delivered
+5440,Ishaan Gupta,Delhi,Curry Leaf,South Indian,Bengaluru,2024-02-03,,676.85,0,,Credit Card,Cancelled
+5441,Neha Khan,Hyderabad,Wrap N Roll,Fast Food,Pune,2024-01-15,45.0,474.11,20,,Wallet,Delivered
+5442,Saanvi Khan,Unknown,Wok This Way,Chinese,Mumbai,11/03/2024,,1013.26,0,,UPI,Cancelled
+5443,Arjun Khan,Pune,Curry Leaf,South Indian,Bengaluru,2024-03-07,40.0,799.52,20,5.0,Cash on Delivery,Delivered
+5444,Aisha Chauhan,Bhopal,Bella Pasta,Italian,Pune,2024-02-17,22.0,225.75,49,5.0,Credit Card,Delivered
+5445,Devansh Gupta,Bengaluru,Wrap N Roll,Fast Food,Pune,05/02/2024,30.0,155.78,0,4.0,Debit Card,Delivered
+5446,Simran Khan,Chennai,Burger Barn,Fast Food,Bengaluru,2024-02-29,28.0,996.69,20,4.0,Debit Card,Delivered
+5447,Pooja Mehta,Unknown,Dosa Point,South Indian,Chennai,2024-01-13,40.0,1151.76,30,,Debit Card,Delivered
+5448,Devansh Joshi,Chennai,Curry Leaf,South Indian,Bengaluru,14/02/2024,25.0,1107.89,40,,Credit Card,Delivered
+5449,Kabir Reddy,Bengaluru,Wrap N Roll,Fast Food,Pune,2024-01-13,40.0,516.03,0,4.0,Cash on Delivery,Delivered
+5450,Aarav Mehta,Pune,Burger Barn,Fast Food,Bengaluru,2024-03-11,25.0,807.34,20,4.0,UPI,Delivered
+5451,Zara Rao,Bengaluru,Curry Leaf,South Indian,Bengaluru,22/02/2024,28.0,1091.71,30,,Cash on Delivery,Delivered
+5452,Rahul Reddy,Delhi,Wrap N Roll,Fast Food,Pune,2024-03-09,22.0,828.08,40,5.0,Credit Card,Delivered
+5453,Ananya Rao,Bengaluru,Sushi Central,Japanese,Delhi,2024-03-17,32.0,751.48,30,5.0,Cash on Delivery,Delivered
+5454,Rohan Khan,Pune,Sweet Tooth Bakery,Bakery,Bhopal,13/01/2024,28.0,751.17,0,4.0,Credit Card,Delivered
+5455,Priya Patel,Pune,Pizza Corner,Italian,Mumbai,2024-02-29,22.0,404.78,40,4.0,UPI,Delivered
+5456,Priya Sharma,Bengaluru,Bella Pasta,Italian,Pune,2024-01-05,35.0,557.63,49,4.0,Debit Card,Delivered
+5457,Devansh Kapoor,Chennai,Sweet Tooth Bakery,Bakery,Bhopal,08/03/2024,,649.79,0,,Cash on Delivery,Cancelled
+5458,Vivaan Reddy,Hyderabad,Green Bowl,Healthy,Bengaluru,2024-02-01,,684.04,0,,UPI,Cancelled
+5459,Aarav Sharma,Pune,Wok This Way,Chinese,Mumbai,2024-03-21,30.0,352.26,20,2.0,Credit Card,Delivered
+5460,Rohan Sharma,Chennai,Cafe Mocha,Cafe,Indore,11/02/2024,25.0,393.07,0,5.0,UPI,Delivered
+5461,Neha Patel,Mumbai,Cafe Mocha,Cafe,Indore,2024-03-23,32.0,1133.08,0,4.0,Wallet,Delivered
+5462,Ananya Iyer,Hyderabad,Wok This Way,Chinese,Mumbai,2024-02-26,35.0,607.09,20,4.0,Debit Card,Delivered
+5463,Arjun Singh,Mumbai,Spice Route,North Indian,Bhopal,24/03/2024,25.0,1067.64,20,1.0,Cash on Delivery,Delivered
+5464,Arjun Patel,Chennai,Pizza Corner,Italian,Mumbai,2024-01-31,18.0,167.49,0,,Cash on Delivery,Delivered
+5465,Kunal Gupta,Unknown,Dragon Wok,Chinese,Delhi,2024-02-08,32.0,1008.73,40,4.0,Cash on Delivery,Delivered
+5466,Aisha Gupta,Mumbai,Dosa Point,South Indian,Chennai,18/03/2024,40.0,293.8,40,4.0,Wallet,Delivered
+5467,Devansh Iyer,Chennai,Wrap N Roll,Fast Food,Pune,2024-01-08,,255.46,0,,Wallet,Cancelled
+5468,Nisha Malhotra,Pune,Wrap N Roll,Fast Food,Pune,2024-02-25,30.0,629.19,30,,Debit Card,Delivered
+5469,Arjun Malhotra,Indore,Bella Pasta,Italian,Pune,15/01/2024,30.0,1024.14,30,3.0,Credit Card,Delivered
+5470,Simran Nair,Chennai,Pizza Corner,Italian,Mumbai,2024-03-19,,291.66,0,,Credit Card,Cancelled
+5471,Pooja Patel,Indore,Cafe Mocha,Cafe,Indore,2024-03-19,,569.16,0,,UPI,Cancelled
+5472,Aisha Rao,Bhopal,Dragon Wok,Chinese,Delhi,20/02/2024,,355.48,49,4.0,Cash on Delivery,Delivered
+5473,Vihaan Khan,Indore,Wok This Way,Chinese,Mumbai,2024-01-05,,402.69,0,,Wallet,Cancelled
+5474,Nisha Kapoor,Hyderabad,Pizza Corner,Italian,Mumbai,2024-03-17,45.0,988.83,20,,Credit Card,Delivered
+5475,Kabir Malhotra,Indore,Burger Barn,Fast Food,Bengaluru,20/01/2024,30.0,728.44,30,4.0,UPI,Delivered
+5476,Zara Nair,Chennai,Spice Route,North Indian,Bhopal,2024-02-26,,543.92,0,,UPI,Cancelled
+5477,Aarav Iyer,Hyderabad,Dragon Wok,Chinese,Delhi,2024-03-15,30.0,244.78,40,4.0,UPI,Delivered
+5478,Ananya Sharma,Hyderabad,Curry Leaf,South Indian,Bengaluru,21/02/2024,32.0,716.78,30,2.0,Credit Card,Delivered
+5479,Yash Chauhan,Chennai,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-07,32.0,492.43,49,,UPI,Delivered
+5480,Aisha Singh,Pune,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-08,32.0,634.88,49,5.0,Wallet,Delivered
+5481,Yash Khan,Bengaluru,Dosa Point,South Indian,Chennai,04/03/2024,40.0,347.48,30,1.0,UPI,Delivered
+5482,Ishaan Kapoor,Mumbai,Wok This Way,Chinese,Mumbai,2024-01-04,45.0,654.79,40,5.0,Cash on Delivery,Delivered
+5483,Zara Nair,Indore,Sushi Central,Japanese,Delhi,2024-03-03,18.0,210.13,49,3.0,UPI,Delivered
+5484,Saanvi Sharma,Bhopal,Biryani House,North Indian,Hyderabad,08/01/2024,,1051.63,0,,Cash on Delivery,Cancelled
+5485,Rahul Chauhan,Bhopal,Sushi Central,Japanese,Delhi,2024-02-03,45.0,1156.68,40,,Cash on Delivery,Delivered
+5486,Priya Rao,Bhopal,Cafe Mocha,Cafe,Indore,2024-03-17,18.0,955.17,30,,Cash on Delivery,Delivered
+5487,Priya Nair,Indore,Wok This Way,Chinese,Mumbai,18/02/2024,50.0,810.08,49,5.0,Debit Card,Delivered
+5488,Vihaan Sharma,Chennai,Green Bowl,Healthy,Bengaluru,2024-03-11,50.0,759.3,20,1.0,Debit Card,Delivered
+5489,Yash Sharma,Delhi,Cafe Mocha,Cafe,Indore,2024-03-30,,979.8,0,4.0,Debit Card,Delivered
+5490,Pooja Chauhan,Delhi,Dosa Point,South Indian,Chennai,26/02/2024,25.0,554.97,30,1.0,Credit Card,Delivered
+5491,Tara Sharma,Pune,Spice Route,North Indian,Bhopal,2024-01-16,45.0,1032.84,40,,UPI,Delivered
+5492,Rohan Verma,Unknown,Burger Barn,Fast Food,Bengaluru,2024-01-19,28.0,1028.93,0,4.0,Debit Card,Delivered
+5493,Nisha Iyer,Delhi,Sushi Central,Japanese,Delhi,07/03/2024,,1184.04,0,,Credit Card,Cancelled
+5494,Yash Khan,Unknown,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-02,32.0,342.63,49,4.0,Credit Card,Delivered
+5495,Kabir Mehta,Bhopal,Bella Pasta,Italian,Pune,2024-01-13,45.0,1116.03,40,4.0,Cash on Delivery,Delivered
+5496,Ishaan Reddy,Mumbai,Tandoori Nights,North Indian,Indore,26/03/2024,,281.99,40,5.0,Cash on Delivery,Delivered
+5497,Kabir Nair,Chennai,Bella Pasta,Italian,Pune,2024-02-28,35.0,884.36,20,5.0,Debit Card,Delivered
+5498,Zara Chauhan,Hyderabad,Dosa Point,South Indian,Chennai,2024-03-22,22.0,468.87,49,5.0,Cash on Delivery,Delivered
+5499,Priya Singh,Chennai,Dosa Point,South Indian,Chennai,05/03/2024,35.0,823.09,49,4.0,UPI,Delivered
+5500,Saanvi Das,Mumbai,Sushi Central,Japanese,Delhi,2024-01-11,,843.08,0,,Cash on Delivery,Cancelled
+5501,Kunal Mehta,Hyderabad,Wrap N Roll,Fast Food,Pune,2024-01-18,18.0,416.66,49,2.0,UPI,Delivered
+5502,Kabir Rao,Bhopal,Dragon Wok,Chinese,Delhi,26/01/2024,22.0,866.49,0,,Credit Card,Delivered
+5503,Yash Kapoor,Chennai,Dragon Wok,Chinese,Delhi,2024-01-14,50.0,473.93,0,1.0,Cash on Delivery,Delivered
+5504,Meera Rao,Indore,Dragon Wok,Chinese,Delhi,2024-02-10,,917.9,0,,Cash on Delivery,Cancelled
+5505,Ishaan Verma,Indore,Sweet Tooth Bakery,Bakery,Bhopal,11/01/2024,,398.21,0,,Cash on Delivery,Cancelled
+5506,Devansh Gupta,Delhi,Dosa Point,South Indian,Chennai,2024-03-29,30.0,310.46,49,3.0,UPI,Delivered
+5507,Ananya Verma,Mumbai,Bella Pasta,Italian,Pune,2024-01-05,,573.17,0,,Debit Card,Cancelled
+5508,Ishaan Patel,Hyderabad,Green Bowl,Healthy,Bengaluru,14/02/2024,45.0,290.89,40,5.0,Credit Card,Delivered
+5509,Meera Iyer,Indore,Dosa Point,South Indian,Chennai,2024-03-20,,163.54,0,,Cash on Delivery,Cancelled
+5510,Meera Nair,Unknown,Cafe Mocha,Cafe,Indore,2024-03-22,32.0,948.65,49,2.0,UPI,Delivered
+5511,Aarav Das,Indore,Dosa Point,South Indian,Chennai,25/02/2024,40.0,727.85,20,5.0,Cash on Delivery,Delivered
+5512,Aarav Singh,Pune,Cafe Mocha,Cafe,Indore,2024-01-18,,615.39,49,4.0,Debit Card,Delivered
+5513,Kabir Mehta,Chennai,Spice Route,North Indian,Bhopal,2024-01-13,50.0,1111.19,20,4.0,Credit Card,Delivered
+5514,Rahul Khan,Mumbai,Pizza Corner,Italian,Mumbai,06/03/2024,30.0,824.52,40,,Wallet,Delivered
+5515,Devansh Sharma,Bengaluru,Dosa Point,South Indian,Chennai,2024-02-11,32.0,987.39,30,5.0,Debit Card,Delivered
+5516,Diya Reddy,Indore,Sushi Central,Japanese,Delhi,2024-02-17,30.0,683.57,40,5.0,Wallet,Delivered
+5517,Arjun Verma,Indore,Green Bowl,Healthy,Bengaluru,20/03/2024,40.0,739.85,40,3.0,Credit Card,Delivered
+5518,Meera Nair,Bengaluru,Dosa Point,South Indian,Chennai,2024-03-30,32.0,287.28,40,1.0,Debit Card,Delivered
+5519,Zara Malhotra,Bengaluru,Cafe Mocha,Cafe,Indore,2024-02-13,40.0,437.86,0,4.0,Wallet,Delivered
+5520,Ananya Khan,Chennai,Pizza Corner,Italian,Mumbai,28/01/2024,40.0,501.09,0,3.0,Cash on Delivery,Delivered
+5521,Priya Malhotra,Bengaluru,Burger Barn,Fast Food,Bengaluru,2024-03-05,,273.24,0,,Credit Card,Cancelled
+5522,Ananya Reddy,Indore,Sushi Central,Japanese,Delhi,2024-01-11,30.0,938.29,0,,Cash on Delivery,Delivered
+5523,Saanvi Mehta,Bhopal,Wok This Way,Chinese,Mumbai,23/01/2024,35.0,1052.18,49,4.0,UPI,Delivered
+5524,Devansh Verma,Delhi,Burger Barn,Fast Food,Bengaluru,2024-03-03,30.0,774.76,30,5.0,Cash on Delivery,Delivered
+5525,Diya Kapoor,Bengaluru,Biryani House,North Indian,Hyderabad,2024-01-27,30.0,179.29,49,4.0,Cash on Delivery,Delivered
+5526,Zara Verma,Mumbai,Wrap N Roll,Fast Food,Pune,06/01/2024,25.0,292.83,40,4.0,Wallet,Delivered
+5527,Zara Singh,Pune,Dosa Point,South Indian,Chennai,2024-01-15,22.0,829.85,49,,Wallet,Delivered
+5528,Aarav Gupta,Indore,Bella Pasta,Italian,Pune,2024-01-30,22.0,589.07,0,1.0,Cash on Delivery,Delivered
+5529,Kabir Rao,Pune,Sushi Central,Japanese,Delhi,27/01/2024,40.0,865.4,40,4.0,UPI,Delivered
+5530,Ananya Reddy,Hyderabad,Tandoori Nights,North Indian,Indore,2024-02-12,50.0,968.51,49,,Credit Card,Delivered
+5531,Rahul Sharma,Hyderabad,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-23,,285.43,40,2.0,UPI,Delivered
+5532,Vihaan Khan,Chennai,Bella Pasta,Italian,Pune,08/02/2024,,244.85,0,,Debit Card,Cancelled
+5533,Rahul Iyer,Indore,Dosa Point,South Indian,Chennai,2024-03-13,40.0,1067.5,30,,Debit Card,Delivered
+5534,Yash Nair,Hyderabad,Biryani House,North Indian,Hyderabad,2024-03-30,,1098.35,0,,Cash on Delivery,Cancelled
+5535,Tara Iyer,Indore,Biryani House,North Indian,Hyderabad,28/02/2024,,1166.52,0,,Credit Card,Cancelled
+5536,Priya Khan,Mumbai,Wrap N Roll,Fast Food,Pune,2024-01-02,50.0,412.06,0,4.0,Cash on Delivery,Delivered
+5537,Kunal Patel,Indore,Tandoori Nights,North Indian,Indore,2024-02-11,,169.87,0,,Cash on Delivery,Cancelled
+5538,Vivaan Kapoor,Mumbai,Burger Barn,Fast Food,Bengaluru,27/01/2024,25.0,471.4,49,,Debit Card,Delivered
+5539,Devansh Khan,Pune,Cafe Mocha,Cafe,Indore,2024-02-26,28.0,788.56,49,1.0,Credit Card,Delivered
+5540,Rohan Das,Hyderabad,Curry Leaf,South Indian,Bengaluru,2024-02-16,,596.76,0,,Credit Card,Cancelled
+5541,Vihaan Singh,Delhi,Green Bowl,Healthy,Bengaluru,16/02/2024,,1009.86,0,,Wallet,Cancelled
+5542,Yash Singh,Bhopal,Curry Leaf,South Indian,Bengaluru,2024-01-09,,245.99,0,,Debit Card,Cancelled
+5543,Rohan Singh,Unknown,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-30,,883.02,49,,UPI,Delivered
+5544,Arjun Gupta,Chennai,Dosa Point,South Indian,Chennai,03/03/2024,,941.02,0,,Cash on Delivery,Cancelled
+5545,Ananya Das,Indore,Pizza Corner,Italian,Mumbai,2024-01-13,,1149.57,49,,Debit Card,Delivered
+5546,Vivaan Gupta,Chennai,Wrap N Roll,Fast Food,Pune,2024-01-24,28.0,506.69,30,,Credit Card,Delivered
+5547,Rohan Patel,Mumbai,Curry Leaf,South Indian,Bengaluru,04/01/2024,25.0,689.5,40,,Cash on Delivery,Delivered
+5548,Aditya Sharma,Indore,Spice Route,North Indian,Bhopal,2024-03-18,30.0,342.81,30,5.0,Wallet,Delivered
+5549,Diya Mehta,Indore,Curry Leaf,South Indian,Bengaluru,2024-02-27,30.0,572.62,20,2.0,Credit Card,Delivered
+5550,Aditya Chauhan,Hyderabad,Green Bowl,Healthy,Bengaluru,13/01/2024,22.0,712.53,49,,Debit Card,Delivered
+5551,Zara Sharma,Mumbai,Curry Leaf,South Indian,Bengaluru,2024-02-23,18.0,1075.09,30,4.0,Debit Card,Delivered
+5552,Diya Kapoor,Hyderabad,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-06,22.0,487.25,49,3.0,UPI,Delivered
+5553,Tara Joshi,Hyderabad,Curry Leaf,South Indian,Bengaluru,10/01/2024,,470.42,0,,Credit Card,Cancelled
+5554,Arjun Mehta,Delhi,Green Bowl,Healthy,Bengaluru,2024-03-12,22.0,290.0,20,,Credit Card,Delivered
+5555,Pooja Sharma,Bengaluru,Dosa Point,South Indian,Chennai,2024-01-02,35.0,941.79,20,,Credit Card,Delivered
+5556,Devansh Das,Hyderabad,Spice Route,North Indian,Bhopal,30/01/2024,18.0,469.41,40,3.0,Cash on Delivery,Delivered
+5557,Rahul Chauhan,Bhopal,Burger Barn,Fast Food,Bengaluru,2024-03-11,32.0,504.53,40,,UPI,Delivered
+5558,Aditya Gupta,Chennai,Dosa Point,South Indian,Chennai,2024-02-03,45.0,829.95,40,,Cash on Delivery,Delivered
+5559,Priya Reddy,Chennai,Dragon Wok,Chinese,Delhi,16/01/2024,35.0,897.88,49,,Credit Card,Delivered
+5560,Aarav Das,Pune,Spice Route,North Indian,Bhopal,2024-01-02,35.0,465.62,49,,Debit Card,Delivered
+5561,Ishaan Malhotra,Hyderabad,Biryani House,North Indian,Hyderabad,2024-02-06,32.0,252.41,49,4.0,Wallet,Delivered
+5562,Priya Patel,Bengaluru,Bella Pasta,Italian,Pune,19/03/2024,,266.81,0,,Wallet,Cancelled
+5563,Ananya Chauhan,Indore,Bella Pasta,Italian,Pune,2024-02-09,50.0,980.26,0,5.0,Cash on Delivery,Delivered
+5564,Arjun Iyer,Bhopal,Dosa Point,South Indian,Chennai,2024-02-22,45.0,1154.79,30,5.0,UPI,Delivered
+5565,Tara Gupta,Chennai,Pizza Corner,Italian,Mumbai,03/01/2024,30.0,175.75,30,5.0,Debit Card,Delivered
+5566,Arjun Kapoor,Mumbai,Green Bowl,Healthy,Bengaluru,2024-02-13,22.0,881.36,30,4.0,UPI,Delivered
+5567,Kunal Nair,Delhi,Burger Barn,Fast Food,Bengaluru,2024-02-05,,507.14,0,,Debit Card,Cancelled
+5568,Kabir Gupta,Bhopal,Curry Leaf,South Indian,Bengaluru,26/02/2024,30.0,578.7,49,2.0,Unknown,Delivered
+5569,Diya Khan,Unknown,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-16,,1075.68,0,,UPI,Cancelled
+5570,Saanvi Sharma,Bhopal,Pizza Corner,Italian,Mumbai,2024-01-31,28.0,261.16,40,5.0,Credit Card,Delivered
+5571,Ananya Chauhan,Chennai,Wok This Way,Chinese,Mumbai,21/01/2024,32.0,644.54,20,2.0,Cash on Delivery,Delivered
+5572,Kunal Malhotra,Mumbai,Cafe Mocha,Cafe,Indore,2024-01-31,22.0,538.88,20,,Cash on Delivery,Delivered
+5573,Simran Rao,Hyderabad,Green Bowl,Healthy,Bengaluru,2024-02-29,45.0,250.0,49,4.0,Debit Card,Delivered
+5574,Meera Nair,Hyderabad,Biryani House,North Indian,Hyderabad,20/02/2024,,669.31,49,4.0,Credit Card,Delivered
+5575,Aditya Mehta,Mumbai,Curry Leaf,South Indian,Bengaluru,2024-02-29,18.0,1126.31,40,2.0,UPI,Delivered
+5576,Arjun Khan,Bengaluru,Dragon Wok,Chinese,Delhi,2024-02-11,,525.7,0,,Credit Card,Cancelled
+5577,Aarav Nair,Indore,Green Bowl,Healthy,Bengaluru,05/03/2024,50.0,849.33,0,5.0,UPI,Delivered
+5578,Zara Kapoor,Indore,Green Bowl,Healthy,Bengaluru,2024-03-22,50.0,885.18,20,5.0,Credit Card,Delivered
+5579,Saanvi Singh,Unknown,Pizza Corner,Italian,Mumbai,2024-02-13,,168.94,0,,Cash on Delivery,Cancelled
+5580,Ananya Malhotra,Mumbai,Pizza Corner,Italian,Mumbai,02/01/2024,,1071.45,49,,Credit Card,Delivered
+5581,Simran Sharma,Chennai,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-13,22.0,1186.29,0,4.0,Credit Card,Delivered
+5582,Vivaan Joshi,Chennai,Curry Leaf,South Indian,Bengaluru,2024-03-05,,670.93,0,,Unknown,Cancelled
+5583,Kabir Kapoor,Bengaluru,Spice Route,North Indian,Bhopal,13/02/2024,50.0,751.91,40,2.0,UPI,Delivered
+5584,Priya Verma,Mumbai,Cafe Mocha,Cafe,Indore,2024-03-19,50.0,188.58,20,,Credit Card,Delivered
+5585,Tara Khan,Indore,Wok This Way,Chinese,Mumbai,2024-01-23,18.0,1160.52,40,4.0,Credit Card,Delivered
+5586,Rahul Joshi,Bhopal,Tandoori Nights,North Indian,Indore,15/01/2024,,921.26,0,,UPI,Cancelled
+5587,Tara Das,Bengaluru,Spice Route,North Indian,Bhopal,2024-02-03,35.0,1049.14,20,4.0,Debit Card,Delivered
+5588,Rohan Malhotra,Bhopal,Tandoori Nights,North Indian,Indore,2024-03-01,25.0,365.59,40,5.0,Wallet,Delivered
+5589,Ishaan Reddy,Chennai,Tandoori Nights,North Indian,Indore,25/03/2024,22.0,1029.44,30,5.0,Credit Card,Delivered
+5590,Vihaan Singh,Bengaluru,Dragon Wok,Chinese,Delhi,2024-03-14,35.0,587.24,30,2.0,UPI,Delivered
+5591,Nisha Khan,Delhi,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-30,25.0,370.25,49,4.0,Credit Card,Delivered
+5592,Pooja Chauhan,Mumbai,Tandoori Nights,North Indian,Indore,16/03/2024,,168.71,0,,Wallet,Cancelled
+5593,Tara Nair,Chennai,Bella Pasta,Italian,Pune,2024-02-17,,565.38,0,,Wallet,Cancelled
+5594,Yash Verma,Pune,Dosa Point,South Indian,Chennai,2024-01-22,35.0,611.5,20,1.0,Credit Card,Delivered
+5595,Zara Singh,Pune,Sweet Tooth Bakery,Bakery,Bhopal,03/02/2024,40.0,1056.89,0,1.0,Debit Card,Delivered
+5596,Rohan Mehta,Mumbai,Wok This Way,Chinese,Mumbai,2024-01-10,32.0,330.27,40,1.0,Wallet,Delivered
+5597,Kunal Sharma,Mumbai,Pizza Corner,Italian,Mumbai,2024-01-20,40.0,485.39,40,,UPI,Delivered
+5598,Meera Das,Indore,Curry Leaf,South Indian,Bengaluru,13/03/2024,,754.36,0,,Wallet,Delivered
+5599,Devansh Khan,Mumbai,Pizza Corner,Italian,Mumbai,2024-02-17,45.0,664.49,40,3.0,Credit Card,Delivered
+5600,Nisha Patel,Hyderabad,Burger Barn,Fast Food,Bengaluru,2024-01-15,,642.59,0,,Cash on Delivery,Cancelled
+5601,Aditya Iyer,Mumbai,Wok This Way,Chinese,Mumbai,29/01/2024,32.0,1085.92,40,4.0,Credit Card,Delivered
+5602,Pooja Reddy,Hyderabad,Curry Leaf,South Indian,Bengaluru,2024-01-29,35.0,642.02,0,4.0,Credit Card,Delivered
+5603,Rohan Verma,Pune,Curry Leaf,South Indian,Bengaluru,2024-01-31,40.0,796.98,49,4.0,Unknown,Delivered
+5604,Tara Mehta,Pune,Green Bowl,Healthy,Bengaluru,10/02/2024,,222.38,0,,Debit Card,Cancelled
+5605,Ananya Khan,Bengaluru,Dosa Point,South Indian,Chennai,2024-02-27,45.0,479.71,30,2.0,Credit Card,Delivered
+5606,Aarav Malhotra,Mumbai,Sweet Tooth Bakery,Bakery,Bhopal,2024-01-11,22.0,1121.69,20,4.0,Credit Card,Delivered
+5607,Vihaan Joshi,Mumbai,Cafe Mocha,Cafe,Indore,05/01/2024,,281.29,0,,UPI,Cancelled
+5608,Aditya Chauhan,Mumbai,Dragon Wok,Chinese,Delhi,2024-01-14,,397.13,49,,UPI,Delivered
+5609,Priya Nair,Hyderabad,Dosa Point,South Indian,Chennai,2024-01-28,50.0,154.98,20,5.0,UPI,Delivered
+5610,Kabir Iyer,Mumbai,Green Bowl,Healthy,Bengaluru,31/01/2024,25.0,788.92,0,,Credit Card,Delivered
+5611,Ananya Iyer,Bengaluru,Sushi Central,Japanese,Delhi,2024-01-07,35.0,262.18,30,,Cash on Delivery,Delivered
+5612,Meera Gupta,Hyderabad,Bella Pasta,Italian,Pune,2024-03-27,,756.26,49,2.0,Credit Card,Delivered
+5613,Aarav Khan,Bhopal,Bella Pasta,Italian,Pune,09/03/2024,,1011.71,40,5.0,Debit Card,Delivered
+5614,Meera Das,Hyderabad,Bella Pasta,Italian,Pune,2024-02-12,28.0,1028.67,30,4.0,UPI,Delivered
+5615,Yash Mehta,Indore,Wok This Way,Chinese,Mumbai,2024-02-03,28.0,318.21,30,5.0,Cash on Delivery,Delivered
+5616,Nisha Verma,Unknown,Sushi Central,Japanese,Delhi,14/03/2024,40.0,659.09,40,5.0,Wallet,Delivered
+5617,Priya Das,Bhopal,Bella Pasta,Italian,Pune,2024-01-26,40.0,170.43,49,3.0,Credit Card,Delivered
+5618,Pooja Das,Mumbai,Wrap N Roll,Fast Food,Pune,2024-03-05,18.0,552.15,49,,Credit Card,Delivered
+5619,Neha Patel,Bengaluru,Biryani House,North Indian,Hyderabad,23/03/2024,,1172.49,0,,Cash on Delivery,Cancelled
+5620,Ishaan Joshi,Bhopal,Tandoori Nights,North Indian,Indore,2024-03-12,,964.97,0,,UPI,Cancelled
+5621,Diya Kapoor,Bhopal,Green Bowl,Healthy,Bengaluru,2024-01-19,45.0,229.32,49,2.0,Debit Card,Delivered
+5622,Ishaan Khan,Hyderabad,Bella Pasta,Italian,Pune,02/02/2024,50.0,895.29,40,4.0,Cash on Delivery,Delivered
+5623,Rohan Malhotra,Indore,Dragon Wok,Chinese,Delhi,2024-01-09,30.0,652.4,0,,Debit Card,Delivered
+5624,Saanvi Verma,Chennai,Sweet Tooth Bakery,Bakery,Bhopal,2024-03-26,40.0,763.11,0,4.0,Debit Card,Delivered
+5625,Pooja Kapoor,Hyderabad,Dragon Wok,Chinese,Delhi,11/03/2024,18.0,859.46,40,4.0,Wallet,Delivered
+5626,Meera Mehta,Hyderabad,Sushi Central,Japanese,Delhi,2024-01-21,30.0,928.5,30,,Credit Card,Delivered
+5627,Aditya Singh,Hyderabad,Burger Barn,Fast Food,Bengaluru,2024-03-06,,223.3,0,,UPI,Cancelled
+5628,Nisha Nair,Bhopal,Spice Route,North Indian,Bhopal,20/03/2024,,1168.78,0,,Wallet,Cancelled
+5629,Aditya Iyer,Hyderabad,Bella Pasta,Italian,Pune,2024-02-05,,1059.16,0,,Credit Card,Cancelled
+5630,Vihaan Rao,Pune,Bella Pasta,Italian,Pune,2024-03-08,32.0,533.12,49,4.0,UPI,Delivered
+5631,Rahul Gupta,Hyderabad,Dosa Point,South Indian,Chennai,16/02/2024,28.0,1196.91,0,,Credit Card,Delivered
+5632,Ishaan Khan,Indore,Bella Pasta,Italian,Pune,2024-01-25,25.0,1015.6,49,3.0,UPI,Delivered
+5633,Rohan Malhotra,Bhopal,Spice Route,North Indian,Bhopal,2024-02-29,32.0,231.09,20,2.0,Debit Card,Delivered
+5634,Kunal Kapoor,Pune,Burger Barn,Fast Food,Bengaluru,29/03/2024,45.0,298.17,20,,UPI,Delivered
+5635,Diya Verma,Delhi,Burger Barn,Fast Food,Bengaluru,2024-02-23,32.0,636.17,40,2.0,Wallet,Delivered
+5636,Pooja Khan,Indore,Cafe Mocha,Cafe,Indore,2024-02-14,25.0,860.44,30,4.0,Cash on Delivery,Delivered
+5637,Yash Malhotra,Chennai,Cafe Mocha,Cafe,Indore,12/02/2024,32.0,629.4,49,,Cash on Delivery,Delivered
+5638,Tara Patel,Delhi,Sweet Tooth Bakery,Bakery,Bhopal,2024-02-13,25.0,1033.77,20,1.0,Credit Card,Delivered
+5639,Aditya Gupta,Hyderabad,Biryani House,North Indian,Hyderabad,2024-03-18,32.0,721.11,0,1.0,Debit Card,Delivered
+5640,Aditya Joshi,Pune,Burger Barn,Fast Food,Bengaluru,02/02/2024,,1056.13,0,,Credit Card,Delivered
+5641,Ishaan Rao,Bhopal,Dosa Point,South Indian,Chennai,2024-02-17,,796.59,0,,Debit Card,Cancelled
+5642,Neha Malhotra,Pune,Tandoori Nights,North Indian,Indore,2024-02-05,,753.43,0,,Wallet,Cancelled
+5643,Aisha Khan,Indore,Tandoori Nights,North Indian,Indore,20/01/2024,35.0,699.16,20,4.0,Wallet,Delivered
+5644,Aisha Khan,Bhopal,Cafe Mocha,Cafe,Indore,2024-03-10,32.0,268.34,40,2.0,Wallet,Delivered
+5645,Vihaan Joshi,Bhopal,Curry Leaf,South Indian,Bengaluru,2024-03-25,,547.35,0,,UPI,Cancelled
+5646,Devansh Patel,Unknown,Spice Route,North Indian,Bhopal,22/01/2024,45.0,1164.95,0,,Cash on Delivery,Delivered
+5647,Priya Verma,Bengaluru,Tandoori Nights,North Indian,Indore,2024-01-28,50.0,982.89,49,1.0,Credit Card,Delivered
+5648,Priya Gupta,Chennai,Pizza Corner,Italian,Mumbai,2024-02-29,50.0,567.12,49,,Wallet,Delivered
+5649,Ananya Khan,Indore,Biryani House,North Indian,Hyderabad,02/01/2024,40.0,1031.75,49,2.0,Debit Card,Delivered
+5650,Kabir Verma,Bhopal,Wok This Way,Chinese,Mumbai,2024-03-18,18.0,1034.31,0,,Credit Card,Delivered
